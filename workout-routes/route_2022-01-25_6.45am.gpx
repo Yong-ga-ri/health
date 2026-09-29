@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Apple Health Export" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <time>2026-09-22T23:28:28Z</time>
+  </metadata>
+  <trk>
+    <name>Route 2022-01-25 6:45am</name>
+    <trkseg>
+      <trkpt lon="-122.031569" lat="37.366681"><ele>28.819902</ele><time>2022-01-24T21:45:27Z</time><extensions><speed>0.000000</speed><course>112.471680</course><hAcc>28.689285</hAcc><vAcc>6.081897</vAcc></extensions></trkpt>
+      <trkpt lon="-122.031569" lat="37.366681"><ele>28.819902</ele><time>2022-01-24T21:45:27Z</time><extensions><speed>0.000000</speed><course>112.471680</course><hAcc>28.694588</hAcc><vAcc>6.092837</vAcc></extensions></trkpt>
+      <trkpt lon="-122.031569" lat="37.366681"><ele>28.819902</ele><time>2022-01-24T21:45:28Z</time><extensions><speed>0.000000</speed><course>112.471680</course><hAcc>28.735022</hAcc><vAcc>6.114953</vAcc></extensions></trkpt>
+      <trkpt lon="-122.031569" lat="37.366681"><ele>28.819902</ele><time>2022-01-24T21:45:29Z</time><extensions><speed>0.000000</speed><course>112.471680</course><hAcc>28.755447</hAcc><vAcc>6.120593</vAcc></extensions></trkpt>
+      <trkpt lon="-122.031569" lat="37.366681"><ele>28.819902</ele><time>2022-01-24T21:45:30Z</time><extensions><speed>0.000000</speed><course>112.471680</course><hAcc>28.813683</hAcc><vAcc>6.147877</vAcc></extensions></trkpt>
+      <trkpt lon="-122.031569" lat="37.366681"><ele>28.819902</ele><time>2022-01-24T21:45:31Z</time><extensions><speed>0.000000</speed><course>112.471680</course><hAcc>28.852818</hAcc><vAcc>6.160710</vAcc></extensions></trkpt>
+      <trkpt lon="-122.031569" lat="37.366681"><ele>28.819902</ele><time>2022-01-24T21:45:34Z</time><extensions><speed>0.000000</speed><course>112.471680</course><hAcc>28.980984</hAcc><vAcc>6.227596</vAcc></extensions></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

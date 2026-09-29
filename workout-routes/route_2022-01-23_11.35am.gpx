@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Apple Health Export" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <time>2026-09-22T23:28:28Z</time>
+  </metadata>
+  <trk>
+    <name>Route 2022-01-23 11:35am</name>
+    <trkseg>
+      <trkpt lon="-122.030687" lat="37.364925"><ele>38.842201</ele><time>2022-01-23T02:34:59Z</time><extensions><speed>1.086529</speed><course>78.747772</course><hAcc>2.352563</hAcc><vAcc>1.350149</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030683" lat="37.364925"><ele>38.810989</ele><time>2022-01-23T02:35:00Z</time><extensions><speed>1.106029</speed><course>78.925377</course><hAcc>2.220544</hAcc><vAcc>1.281729</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030670" lat="37.364927"><ele>38.726372</ele><time>2022-01-23T02:35:01Z</time><extensions><speed>1.239688</speed><course>82.659897</course><hAcc>1.991104</hAcc><vAcc>1.117792</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030655" lat="37.364928"><ele>38.641331</ele><time>2022-01-23T02:35:02Z</time><extensions><speed>1.345323</speed><course>90.193626</course><hAcc>1.875378</hAcc><vAcc>0.987145</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030640" lat="37.364927"><ele>38.556301</ele><time>2022-01-23T02:35:03Z</time><extensions><speed>1.316216</speed><course>96.892220</course><hAcc>1.843861</hAcc><vAcc>0.895613</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030626" lat="37.364925"><ele>38.471645</ele><time>2022-01-23T02:35:04Z</time><extensions><speed>1.151125</speed><course>100.054695</course><hAcc>1.896457</hAcc><vAcc>0.850319</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030615" lat="37.364924"><ele>38.387688</ele><time>2022-01-23T02:35:05Z</time><extensions><speed>0.848570</speed><course>100.922127</course><hAcc>1.975828</hAcc><vAcc>0.857220</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030607" lat="37.364922"><ele>38.304745</ele><time>2022-01-23T02:35:06Z</time><extensions><speed>0.735481</speed><course>110.665726</course><hAcc>2.011558</hAcc><vAcc>0.917907</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030599" lat="37.364919"><ele>38.222862</ele><time>2022-01-23T02:35:07Z</time><extensions><speed>0.735689</speed><course>118.948357</course><hAcc>2.240306</hAcc><vAcc>1.028958</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030592" lat="37.364915"><ele>38.141758</ele><time>2022-01-23T02:35:08Z</time><extensions><speed>0.726867</speed><course>124.973190</course><hAcc>2.812821</hAcc><vAcc>1.184293</vAcc></extensions></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

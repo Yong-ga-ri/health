@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Apple Health Export" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <time>2026-09-22T23:28:29Z</time>
+  </metadata>
+  <trk>
+    <name>Route 2022-02-03 8:24am</name>
+    <trkseg>
+      <trkpt lon="-122.030397" lat="37.375888"><ele>30.508181</ele><time>2022-02-02T23:24:04Z</time><extensions><speed>0.965897</speed><course>19.825346</course><hAcc>4.752544</hAcc><vAcc>3.352292</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030387" lat="37.375911"><ele>31.114262</ele><time>2022-02-02T23:24:05Z</time><extensions><speed>1.044066</speed><course>21.726192</course><hAcc>4.746061</hAcc><vAcc>3.361464</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030382" lat="37.375915"><ele>30.310528</ele><time>2022-02-02T23:24:06Z</time><extensions><speed>0.898304</speed><course>20.341490</course><hAcc>4.741360</hAcc><vAcc>3.368092</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030376" lat="37.375921"><ele>30.522394</ele><time>2022-02-02T23:24:07Z</time><extensions><speed>0.690991</speed><course>23.180927</course><hAcc>4.742184</hAcc><vAcc>3.366931</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030370" lat="37.375923"><ele>30.623322</ele><time>2022-02-02T23:24:08Z</time><extensions><speed>0.468373</speed><course>38.132877</course><hAcc>4.741894</hAcc><vAcc>3.367340</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030364" lat="37.375927"><ele>30.706228</ele><time>2022-02-02T23:24:09Z</time><extensions><speed>0.477706</speed><course>44.032776</course><hAcc>4.737619</hAcc><vAcc>3.373351</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030360" lat="37.375935"><ele>30.533127</ele><time>2022-02-02T23:24:10Z</time><extensions><speed>0.784633</speed><course>37.301750</course><hAcc>4.735999</hAcc><vAcc>3.375626</vAcc></extensions></trkpt>
+      <trkpt lon="-122.030356" lat="37.375949"><ele>30.622442</ele><time>2022-02-02T23:24:11Z</time><extensions><speed>1.089065</speed><course>28.420898</course><hAcc>4.735605</hAcc><vAcc>3.376179</vAcc></extensions></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
