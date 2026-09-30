@@ -1,0 +1,729 @@
+{
+  "total_workouts": 115,
+  "by_activity": {
+    "Cycling": {
+      "count": 15,
+      "duration_min_total": 574.4212491850058,
+      "duration_min_summary": {
+        "count": 15,
+        "mean": 38.29474994566705,
+        "median": 16.3696694612503,
+        "min": 3.120192170143127,
+        "max": 179.0331299424171,
+        "stddev": 51.47169703090978,
+        "p10": 4.836218369404475,
+        "p25": 8.658943539857864,
+        "p75": 41.78186956445376,
+        "p90": 104.4716715164979
+      },
+      "first_date": "2021-11-21",
+      "last_date": "2026-09-29"
+    },
+    "Running": {
+      "count": 31,
+      "duration_min_total": 749.6864499966304,
+      "duration_min_summary": {
+        "count": 31,
+        "mean": 24.183433870859044,
+        "median": 19.78914999961853,
+        "min": 0.2499499996503194,
+        "max": 52.70619999965032,
+        "stddev": 13.980485632577885,
+        "p10": 7.574516669909159,
+        "p25": 16.28265833457311,
+        "p75": 34.800183331966394,
+        "p90": 43.91636666854222
+      },
+      "first_date": "2025-09-18",
+      "last_date": "2026-09-29"
+    },
+    "Traditional Strength Training": {
+      "count": 16,
+      "duration_min_total": 741.5308025697867,
+      "duration_min_summary": {
+        "count": 16,
+        "mean": 46.34567516061167,
+        "median": 48.77424757480621,
+        "min": 23.93349300026894,
+        "max": 71.08952334920565,
+        "stddev": 12.306552251033404,
+        "p10": 29.597906450430553,
+        "p25": 37.599286091824375,
+        "p75": 53.112407733996704,
+        "p90": 56.22676783402761
+      },
+      "first_date": "2026-07-31",
+      "last_date": "2026-09-29"
+    },
+    "Walking": {
+      "count": 53,
+      "duration_min_total": 1646.5360225518543,
+      "duration_min_summary": {
+        "count": 53,
+        "mean": 31.066717406638762,
+        "median": 24.33969484170278,
+        "min": 10.18263104955355,
+        "max": 102.6095973014831,
+        "stddev": 18.371983837536206,
+        "p10": 14.88429789106051,
+        "p25": 18.85772747397423,
+        "p75": 37.7005296309789,
+        "p90": 53.779232418934505
+      },
+      "first_date": "2021-12-25",
+      "last_date": "2026-06-18"
+    }
+  },
+  "daily": {
+    "2021-11-21": {
+      "workout_count": 1,
+      "duration_min_total": 6.585623029867808,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2021-12-25": {
+      "workout_count": 1,
+      "duration_min_total": 38.23939424753189,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2021-12-26": {
+      "workout_count": 1,
+      "duration_min_total": 16.8153637667497,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2021-12-29": {
+      "workout_count": 1,
+      "duration_min_total": 35.1012361685435,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2021-12-30": {
+      "workout_count": 1,
+      "duration_min_total": 20.93334011038144,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2021-12-31": {
+      "workout_count": 2,
+      "duration_min_total": 117.90595863660177,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-01-08": {
+      "workout_count": 2,
+      "duration_min_total": 33.2472304602464,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-01-09": {
+      "workout_count": 1,
+      "duration_min_total": 54.93466728727023,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-01-10": {
+      "workout_count": 1,
+      "duration_min_total": 17.34810050129891,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-01-17": {
+      "workout_count": 1,
+      "duration_min_total": 34.30005387862523,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-01-18": {
+      "workout_count": 1,
+      "duration_min_total": 70.89207236568133,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-01-21": {
+      "workout_count": 1,
+      "duration_min_total": 53.64597493608792,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-01-22": {
+      "workout_count": 1,
+      "duration_min_total": 102.6095973014831,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-01-23": {
+      "workout_count": 2,
+      "duration_min_total": 41.96771709322929,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-01-25": {
+      "workout_count": 1,
+      "duration_min_total": 10.18263104955355,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-01-29": {
+      "workout_count": 2,
+      "duration_min_total": 43.79473819732666,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-01-30": {
+      "workout_count": 2,
+      "duration_min_total": 68.91138713757198,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-01-31": {
+      "workout_count": 1,
+      "duration_min_total": 17.70950082143148,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-02-02": {
+      "workout_count": 3,
+      "duration_min_total": 54.64445636669795,
+      "activity_counts": {
+        "Walking": 3
+      }
+    },
+    "2022-02-03": {
+      "workout_count": 2,
+      "duration_min_total": 69.03786476254463,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-02-04": {
+      "workout_count": 2,
+      "duration_min_total": 65.41438509027165,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-02-08": {
+      "workout_count": 1,
+      "duration_min_total": 22.26130020221074,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-02-10": {
+      "workout_count": 1,
+      "duration_min_total": 17.62064267396927,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-02-12": {
+      "workout_count": 1,
+      "duration_min_total": 36.47410584688187,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-02-20": {
+      "workout_count": 1,
+      "duration_min_total": 53.81254678964615,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-02-21": {
+      "workout_count": 2,
+      "duration_min_total": 37.85427072445552,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-02-23": {
+      "workout_count": 2,
+      "duration_min_total": 45.33478306333224,
+      "activity_counts": {
+        "Walking": 2
+      }
+    },
+    "2022-04-07": {
+      "workout_count": 1,
+      "duration_min_total": 23.91716952125232,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-05-01": {
+      "workout_count": 1,
+      "duration_min_total": 37.14330562750499,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-05-04": {
+      "workout_count": 1,
+      "duration_min_total": 44.7344663421313,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-05-11": {
+      "workout_count": 1,
+      "duration_min_total": 28.40336645245552,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-05-16": {
+      "workout_count": 1,
+      "duration_min_total": 44.65985184907913,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-05-22": {
+      "workout_count": 1,
+      "duration_min_total": 10.68007004261017,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2022-07-11": {
+      "workout_count": 1,
+      "duration_min_total": 9.305743801593781,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2022-07-16": {
+      "workout_count": 1,
+      "duration_min_total": 23.3836963335673,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-08-23": {
+      "workout_count": 1,
+      "duration_min_total": 68.27959136565526,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-09-05": {
+      "workout_count": 1,
+      "duration_min_total": 24.07272149920464,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-09-19": {
+      "workout_count": 1,
+      "duration_min_total": 25.33252418637276,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-10-05": {
+      "workout_count": 1,
+      "duration_min_total": 131.8782605469227,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2022-10-06": {
+      "workout_count": 1,
+      "duration_min_total": 3.120192170143127,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2022-10-09": {
+      "workout_count": 1,
+      "duration_min_total": 13.50375990867615,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-10-11": {
+      "workout_count": 1,
+      "duration_min_total": 13.1478241900603,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2022-10-23": {
+      "workout_count": 1,
+      "duration_min_total": 8.334854425986608,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2022-11-23": {
+      "workout_count": 1,
+      "duration_min_total": 18.10509754618009,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2023-04-10": {
+      "workout_count": 1,
+      "duration_min_total": 26.48538392186165,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2023-04-13": {
+      "workout_count": 1,
+      "duration_min_total": 31.31282165845235,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2023-05-03": {
+      "workout_count": 1,
+      "duration_min_total": 63.3617879708608,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2023-06-23": {
+      "workout_count": 1,
+      "duration_min_total": 16.60963484446208,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2025-09-01": {
+      "workout_count": 1,
+      "duration_min_total": 37.7005296309789,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2025-09-18": {
+      "workout_count": 1,
+      "duration_min_total": 43.33736666838328,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-02-20": {
+      "workout_count": 1,
+      "duration_min_total": 34.46214999755224,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-03-07": {
+      "workout_count": 1,
+      "duration_min_total": 15.57020000219345,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-03-11": {
+      "workout_count": 1,
+      "duration_min_total": 37.33648333152135,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-03-12": {
+      "workout_count": 1,
+      "duration_min_total": 47.5850666642189,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-03-13": {
+      "workout_count": 1,
+      "duration_min_total": 179.0331299424171,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2026-03-15": {
+      "workout_count": 2,
+      "duration_min_total": 37.0981833299001,
+      "activity_counts": {
+        "Running": 2
+      }
+    },
+    "2026-03-16": {
+      "workout_count": 1,
+      "duration_min_total": 8.98303265372912,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2026-03-17": {
+      "workout_count": 2,
+      "duration_min_total": 24.452749999364222,
+      "activity_counts": {
+        "Running": 2
+      }
+    },
+    "2026-03-18": {
+      "workout_count": 1,
+      "duration_min_total": 46.86136666536331,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-03-19": {
+      "workout_count": 2,
+      "duration_min_total": 21.92864999771118,
+      "activity_counts": {
+        "Running": 2
+      }
+    },
+    "2026-03-20": {
+      "workout_count": 1,
+      "duration_min_total": 19.78914999961853,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-03-22": {
+      "workout_count": 2,
+      "duration_min_total": 57.40446351369222,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1
+      }
+    },
+    "2026-03-24": {
+      "workout_count": 2,
+      "duration_min_total": 38.30876666704814,
+      "activity_counts": {
+        "Running": 2
+      }
+    },
+    "2026-03-25": {
+      "workout_count": 2,
+      "duration_min_total": 36.709983332951865,
+      "activity_counts": {
+        "Running": 2
+      }
+    },
+    "2026-03-27": {
+      "workout_count": 1,
+      "duration_min_total": 17.90586666663488,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-03-31": {
+      "workout_count": 1,
+      "duration_min_total": 35.13821666638056,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-04-01": {
+      "workout_count": 1,
+      "duration_min_total": 17.76191666523615,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-04-05": {
+      "workout_count": 1,
+      "duration_min_total": 7.574516669909159,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-04-14": {
+      "workout_count": 1,
+      "duration_min_total": 18.43119999965032,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-04-17": {
+      "workout_count": 2,
+      "duration_min_total": 34.15548333326975,
+      "activity_counts": {
+        "Running": 2
+      }
+    },
+    "2026-04-22": {
+      "workout_count": 1,
+      "duration_min_total": 52.70619999965032,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-04-28": {
+      "workout_count": 1,
+      "duration_min_total": 11.9940000017484,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-05-03": {
+      "workout_count": 1,
+      "duration_min_total": 14.67873333692551,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-05-06": {
+      "workout_count": 1,
+      "duration_min_total": 43.91636666854222,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-06-17": {
+      "workout_count": 1,
+      "duration_min_total": 52.25091747045517,
+      "activity_counts": {
+        "Cycling": 1
+      }
+    },
+    "2026-06-18": {
+      "workout_count": 1,
+      "duration_min_total": 20.06377985278765,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2026-07-31": {
+      "workout_count": 1,
+      "duration_min_total": 26.31666666666667,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-08-03": {
+      "workout_count": 1,
+      "duration_min_total": 32.87914623419444,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-08-27": {
+      "workout_count": 1,
+      "duration_min_total": 47.4,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-08-29": {
+      "workout_count": 1,
+      "duration_min_total": 34.60766576727232,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-08-31": {
+      "workout_count": 1,
+      "duration_min_total": 38.59649286667506,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-03": {
+      "workout_count": 1,
+      "duration_min_total": 52.75543253421783,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-05": {
+      "workout_count": 1,
+      "duration_min_total": 54.18333333333333,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-08": {
+      "workout_count": 1,
+      "duration_min_total": 51.54438876708348,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-10": {
+      "workout_count": 1,
+      "duration_min_total": 54.52355468471845,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-11": {
+      "workout_count": 2,
+      "duration_min_total": 63.325507911046344,
+      "activity_counts": {
+        "Cycling": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-21": {
+      "workout_count": 1,
+      "duration_min_total": 57.92998098333677,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-23": {
+      "workout_count": 1,
+      "duration_min_total": 46.83814176718394,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-24": {
+      "workout_count": 1,
+      "duration_min_total": 50.14849514961243,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-27": {
+      "workout_count": 1,
+      "duration_min_total": 51.82864901622136,
+      "activity_counts": {
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-28": {
+      "workout_count": 3,
+      "duration_min_total": 72.3672602335612,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-09-29": {
+      "workout_count": 3,
+      "duration_min_total": 110.44027194579442,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    }
+  }
+}

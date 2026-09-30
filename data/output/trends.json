@@ -1,0 +1,410 @@
+{
+  "heart_rate": {
+    "direction": "increasing",
+    "monthly_slope": 0.12578403980436187,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 158,
+      "mean": 98.19303797468355,
+      "median": 94.25,
+      "min": 58.0,
+      "max": 170.0,
+      "stddev": 20.140250654954833,
+      "p10": 78.85,
+      "p25": 86.125,
+      "p75": 103.875,
+      "p90": 121.60000000000002
+    }
+  },
+  "oxygen_saturation": {
+    "direction": "increasing",
+    "monthly_slope": 0.0002217384292855991,
+    "monthly_points": 53,
+    "recent_365_days": {
+      "count": 89,
+      "mean": 97.97752808988764,
+      "median": 98.0,
+      "min": 93.5,
+      "max": 100.0,
+      "stddev": 1.4140329822073365,
+      "p10": 96.0,
+      "p25": 97.0,
+      "p75": 99.0,
+      "p90": 99.6
+    }
+  },
+  "respiratory_rate": {
+    "direction": "increasing",
+    "monthly_slope": 0.06015406162464986,
+    "monthly_points": 35,
+    "recent_365_days": {
+      "count": 17,
+      "mean": 22.36764705882353,
+      "median": 24.0,
+      "min": 9.0,
+      "max": 27.0,
+      "stddev": 4.640276836315594,
+      "p10": 17.05,
+      "p25": 22.5,
+      "p75": 24.5,
+      "p90": 26.4
+    }
+  },
+  "steps": {
+    "direction": "increasing",
+    "monthly_slope": 26.777353963517797,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 150,
+      "mean": 6839.346666666666,
+      "median": 6541.0,
+      "min": 18.0,
+      "max": 18195.0,
+      "stddev": 4076.7312886454793,
+      "p10": 1326.8999999999999,
+      "p25": 3989.0,
+      "p75": 9504.5,
+      "p90": 12589.999999999998
+    }
+  },
+  "walking_running_distance": {
+    "direction": "increasing",
+    "monthly_slope": 0.017320962398837243,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 150,
+      "mean": 5.287394029342667,
+      "median": 4.865961635,
+      "min": 0.015078379999999999,
+      "max": 13.296682652,
+      "stddev": 3.188418920099298,
+      "p10": 0.985657678,
+      "p25": 3.06333372,
+      "p75": 7.3667966485,
+      "p90": 9.85500448646
+    }
+  },
+  "basal_energy": {
+    "direction": "decreasing",
+    "monthly_slope": -4.898404549509366,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 209,
+      "mean": 1564.252081339713,
+      "median": 1827.6090000000002,
+      "min": 39.884,
+      "max": 2197.669,
+      "stddev": 565.7247329443871,
+      "p10": 645.1338000000001,
+      "p25": 1272.892,
+      "p75": 1982.8110000000001,
+      "p90": 2079.3642
+    }
+  },
+  "active_energy": {
+    "direction": "increasing",
+    "monthly_slope": 0.6208864468301084,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 180,
+      "mean": 405.25098333333335,
+      "median": 393.4065,
+      "min": 0.118,
+      "max": 1204.74,
+      "stddev": 280.70162603894966,
+      "p10": 13.290199999999993,
+      "p25": 181.57975000000002,
+      "p75": 583.61225,
+      "p90": 822.5933
+    }
+  },
+  "flights_climbed": {
+    "direction": "increasing",
+    "monthly_slope": 0.027968628467721027,
+    "monthly_points": 57,
+    "recent_365_days": {
+      "count": 134,
+      "mean": 8.253731343283581,
+      "median": 7.0,
+      "min": 1.0,
+      "max": 31.0,
+      "stddev": 6.0569807699531,
+      "p10": 2.0,
+      "p25": 3.0,
+      "p75": 13.0,
+      "p90": 16.0
+    }
+  },
+  "exercise_time": {
+    "direction": "increasing",
+    "monthly_slope": 0.16009412777999937,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 171,
+      "mean": 30.350877192982455,
+      "median": 27.0,
+      "min": 1.0,
+      "max": 138.0,
+      "stddev": 24.389600890111904,
+      "p10": 2.0,
+      "p25": 9.0,
+      "p75": 43.5,
+      "p90": 64.0
+    }
+  },
+  "cycling_distance": {
+    "direction": "increasing",
+    "monthly_slope": 0.06613244251289949,
+    "monthly_points": 30,
+    "recent_365_days": {
+      "count": 59,
+      "mean": 3.230160337817034,
+      "median": 2.862259336002451,
+      "min": 0.40681876100000003,
+      "max": 9.261203762093528,
+      "stddev": 2.236070999815589,
+      "p10": 0.9454117200000001,
+      "p25": 1.5431533175553636,
+      "p75": 4.138354862751701,
+      "p90": 6.376214130400001
+    }
+  },
+  "resting_heart_rate": {
+    "direction": "increasing",
+    "monthly_slope": 0.02113041223749028,
+    "monthly_points": 57,
+    "recent_365_days": {
+      "count": 118,
+      "mean": 66.61016949152543,
+      "median": 67.0,
+      "min": 52.0,
+      "max": 89.0,
+      "stddev": 6.882448752132336,
+      "p10": 57.0,
+      "p25": 63.0,
+      "p75": 71.0,
+      "p90": 74.0
+    }
+  },
+  "vo2_max": {
+    "direction": "decreasing",
+    "monthly_slope": -0.05430437580437581,
+    "monthly_points": 36,
+    "recent_365_days": {
+      "count": 34,
+      "mean": 41.11735294117647,
+      "median": 40.725,
+      "min": 38.07,
+      "max": 45.13,
+      "stddev": 1.8431927320319303,
+      "p10": 39.012,
+      "p25": 40.0325,
+      "p75": 42.01,
+      "p90": 44.143
+    }
+  },
+  "walking_heart_rate": {
+    "direction": "increasing",
+    "monthly_slope": 0.005483096988526255,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 112,
+      "mean": 98.17410714285714,
+      "median": 97.75,
+      "min": 74.0,
+      "max": 120.0,
+      "stddev": 8.309798249258037,
+      "p10": 88.55,
+      "p25": 93.0,
+      "p75": 103.25,
+      "p90": 108.9
+    }
+  },
+  "environmental_audio_exposure": {
+    "direction": "increasing",
+    "monthly_slope": 0.3476771978021975,
+    "monthly_points": 13,
+    "recent_365_days": {
+      "count": 21,
+      "mean": 69.99584285714286,
+      "median": 69.1134,
+      "min": 56.5809,
+      "max": 83.09495,
+      "stddev": 5.90452029362432,
+      "p10": 63.285,
+      "p25": 66.9858,
+      "p75": 72.7398,
+      "p90": 73.982
+    }
+  },
+  "headphone_audio_exposure": {
+    "direction": "decreasing",
+    "monthly_slope": -0.33653471838235294,
+    "monthly_points": 16,
+    "recent_365_days": {
+      "count": 4,
+      "mean": 56.482875,
+      "median": 56.6574,
+      "min": 54.1936,
+      "max": 58.4231,
+      "stddev": 1.762674958455659,
+      "p10": 54.82563999999999,
+      "p25": 55.773700000000005,
+      "p75": 57.366575000000005,
+      "p90": 58.00049
+    }
+  },
+  "stand_time": {
+    "direction": "decreasing",
+    "monthly_slope": -0.014396013411670626,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 147,
+      "mean": 95.98639455782313,
+      "median": 85.0,
+      "min": 3.0,
+      "max": 289.0,
+      "stddev": 59.519996224885475,
+      "p10": 28.200000000000003,
+      "p25": 51.5,
+      "p75": 125.5,
+      "p90": 179.8
+    }
+  },
+  "running_stride_length": {
+    "direction": "decreasing",
+    "monthly_slope": -0.007083333333333329,
+    "monthly_points": 8,
+    "recent_365_days": {
+      "count": 21,
+      "mean": 0.9311904761904762,
+      "median": 0.94,
+      "min": 0.78,
+      "max": 1.1,
+      "stddev": 0.08276328838779852,
+      "p10": 0.83,
+      "p25": 0.88,
+      "p75": 0.98,
+      "p90": 1.02
+    }
+  },
+  "running_vertical_oscillation": {
+    "direction": "decreasing",
+    "monthly_slope": -0.23749999999999996,
+    "monthly_points": 8,
+    "recent_365_days": {
+      "count": 21,
+      "mean": 10.014285714285714,
+      "median": 9.9,
+      "min": 9.0,
+      "max": 11.1,
+      "stddev": 0.5841966400842394,
+      "p10": 9.5,
+      "p25": 9.7,
+      "p75": 10.3,
+      "p90": 10.9
+    }
+  },
+  "running_ground_contact_time": {
+    "direction": "increasing",
+    "monthly_slope": 3.4226190476190474,
+    "monthly_points": 8,
+    "recent_365_days": {
+      "count": 21,
+      "mean": 285.42857142857144,
+      "median": 281.0,
+      "min": 266.0,
+      "max": 326.0,
+      "stddev": 14.861263164924537,
+      "p10": 271.0,
+      "p25": 276.0,
+      "p75": 295.0,
+      "p90": 302.0
+    }
+  },
+  "heart_rate_recovery": {
+    "direction": "decreasing",
+    "monthly_slope": -0.343095000000001,
+    "monthly_points": 4,
+    "recent_365_days": {
+      "count": 16,
+      "mean": 31.454975,
+      "median": 30.872700000000002,
+      "min": 27.4674,
+      "max": 34.978,
+      "stddev": 2.3386020851497302,
+      "p10": 28.677599999999998,
+      "p25": 30.095575000000004,
+      "p75": 33.248625,
+      "p90": 34.490899999999996
+    }
+  },
+  "running_power": {
+    "direction": "decreasing",
+    "monthly_slope": -1.0833333333333333,
+    "monthly_points": 8,
+    "recent_365_days": {
+      "count": 21,
+      "mean": 211.28571428571428,
+      "median": 216.0,
+      "min": 123.0,
+      "max": 257.0,
+      "stddev": 28.910452879785293,
+      "p10": 192.0,
+      "p25": 201.0,
+      "p75": 223.0,
+      "p90": 250.0
+    }
+  },
+  "running_speed": {
+    "direction": "decreasing",
+    "monthly_slope": -0.1420667857142856,
+    "monthly_points": 8,
+    "recent_365_days": {
+      "count": 21,
+      "mean": 8.792775714285714,
+      "median": 8.96768,
+      "min": 4.883655,
+      "max": 10.67225,
+      "stddev": 1.2486030859026875,
+      "p10": 7.87542,
+      "p25": 8.30272,
+      "p75": 9.28825,
+      "p90": 10.4526
+    }
+  },
+  "time_in_daylight": {
+    "direction": "decreasing",
+    "monthly_slope": -0.5158730158730158,
+    "monthly_points": 27,
+    "recent_365_days": {
+      "count": 111,
+      "mean": 42.810810810810814,
+      "median": 33.0,
+      "min": 1.0,
+      "max": 198.0,
+      "stddev": 33.61669323241154,
+      "p10": 10.0,
+      "p25": 19.0,
+      "p75": 61.5,
+      "p90": 84.0
+    }
+  },
+  "hrv": {
+    "direction": "decreasing",
+    "monthly_slope": -0.023949822356885808,
+    "monthly_points": 58,
+    "recent_365_days": {
+      "count": 138,
+      "mean": 49.37613949275362,
+      "median": 47.456575,
+      "min": 16.6441,
+      "max": 109.07900000000001,
+      "stddev": 17.17584275874352,
+      "p10": 30.79453,
+      "p25": 37.198875,
+      "p75": 58.517787500000004,
+      "p90": 71.11306
+    }
+  }
+}

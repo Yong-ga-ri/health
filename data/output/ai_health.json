@@ -1,0 +1,4652 @@
+{
+  "schema_version": "3.0",
+  "source": {
+    "type": "Apple Health export",
+    "canonical_activity_source": "Apple Watch",
+    "generated_from": "내보내기.xml"
+  },
+  "metrics": {
+    "heart_rate": {
+      "name": "Heart Rate",
+      "unit": "count/min",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 86.5
+      },
+      "recent_30_days": {
+        "count": 19,
+        "mean": 95.76315789473684,
+        "median": 99.0,
+        "min": 58.0,
+        "max": 121.0,
+        "stddev": 15.074231527356574,
+        "p10": 78.6,
+        "p25": 87.25,
+        "p75": 105.5,
+        "p90": 110.80000000000001
+      },
+      "recent_90_days": {
+        "count": 21,
+        "mean": 95.64285714285714,
+        "median": 99.0,
+        "min": 58.0,
+        "max": 121.0,
+        "stddev": 14.376319815188149,
+        "p10": 80.0,
+        "p25": 88.0,
+        "p75": 103.0,
+        "p90": 110.0
+      },
+      "baseline": {
+        "name": "Heart Rate",
+        "unit": "count/min",
+        "aggregation": "median",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 787,
+        "mean": 93.70838430749683,
+        "median": 93.0,
+        "min": 53.0,
+        "max": 170.0,
+        "stddev": 14.954963109379412,
+        "p10": 76.0,
+        "p25": 85.0,
+        "p75": 101.0,
+        "p90": 109.0
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.12578403980436187,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 158,
+          "mean": 98.19303797468355,
+          "median": 94.25,
+          "min": 58.0,
+          "max": 170.0,
+          "stddev": 20.140250654954833,
+          "p10": 78.85,
+          "p25": 86.125,
+          "p75": 103.875,
+          "p90": 121.60000000000002
+        }
+      }
+    },
+    "oxygen_saturation": {
+      "name": "Oxygen Saturation",
+      "unit": "%",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 95.0
+      },
+      "recent_30_days": {
+        "count": 16,
+        "mean": 98.0,
+        "median": 98.5,
+        "min": 95.0,
+        "max": 100.0,
+        "stddev": 1.5275252316519468,
+        "p10": 95.75,
+        "p25": 97.0,
+        "p75": 99.0,
+        "p90": 99.5
+      },
+      "recent_90_days": {
+        "count": 16,
+        "mean": 98.0,
+        "median": 98.5,
+        "min": 95.0,
+        "max": 100.0,
+        "stddev": 1.5275252316519468,
+        "p10": 95.75,
+        "p25": 97.0,
+        "p75": 99.0,
+        "p90": 99.5
+      },
+      "baseline": {
+        "name": "Oxygen Saturation",
+        "unit": "%",
+        "aggregation": "median",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 482,
+        "mean": 97.94294605809128,
+        "median": 98.0,
+        "min": 91.0,
+        "max": 100.0,
+        "stddev": 1.6645259397656824,
+        "p10": 96.0,
+        "p25": 97.0,
+        "p75": 99.0,
+        "p90": 100.0
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.0002217384292855991,
+        "monthly_points": 53,
+        "recent_365_days": {
+          "count": 89,
+          "mean": 97.97752808988764,
+          "median": 98.0,
+          "min": 93.5,
+          "max": 100.0,
+          "stddev": 1.4140329822073365,
+          "p10": 96.0,
+          "p25": 97.0,
+          "p75": 99.0,
+          "p90": 99.6
+        }
+      }
+    },
+    "respiratory_rate": {
+      "name": "Respiratory Rate",
+      "unit": "count/min",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-06-28",
+        "value": 23.0
+      },
+      "recent_30_days": {
+        "count": 3,
+        "mean": 21.5,
+        "median": 23.0,
+        "min": 14.5,
+        "max": 27.0,
+        "stddev": 6.383572667401852,
+        "p10": 16.200000000000003,
+        "p25": 18.75,
+        "p75": 25.0,
+        "p90": 26.2
+      },
+      "recent_90_days": {
+        "count": 6,
+        "mean": 23.166666666666668,
+        "median": 24.25,
+        "min": 14.5,
+        "max": 27.0,
+        "stddev": 4.479583313955291,
+        "p10": 18.75,
+        "p25": 23.25,
+        "p75": 25.625,
+        "p90": 26.5
+      },
+      "baseline": {
+        "name": "Respiratory Rate",
+        "unit": "count/min",
+        "aggregation": "median",
+        "period": {
+          "start": "2021-11-07",
+          "end": "2026-06-28"
+        },
+        "count": 106,
+        "mean": 22.40801886792453,
+        "median": 23.0,
+        "min": 7.5,
+        "max": 35.5,
+        "stddev": 4.729759566991262,
+        "p10": 17.125,
+        "p25": 20.5,
+        "p75": 25.0,
+        "p90": 27.5
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.06015406162464986,
+        "monthly_points": 35,
+        "recent_365_days": {
+          "count": 17,
+          "mean": 22.36764705882353,
+          "median": 24.0,
+          "min": 9.0,
+          "max": 27.0,
+          "stddev": 4.640276836315594,
+          "p10": 17.05,
+          "p25": 22.5,
+          "p75": 24.5,
+          "p90": 26.4
+        }
+      }
+    },
+    "steps": {
+      "name": "Steps",
+      "unit": "count",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 1107.0
+      },
+      "recent_30_days": {
+        "count": 20,
+        "mean": 5775.25,
+        "median": 6250.5,
+        "min": 18.0,
+        "max": 13384.0,
+        "stddev": 3628.503851089099,
+        "p10": 1100.1000000000001,
+        "p25": 3449.0,
+        "p75": 7604.25,
+        "p90": 10569.500000000002
+      },
+      "recent_90_days": {
+        "count": 22,
+        "mean": 5765.909090909091,
+        "median": 6250.5,
+        "min": 18.0,
+        "max": 13384.0,
+        "stddev": 3462.256158291542,
+        "p10": 1113.5,
+        "p25": 4143.75,
+        "p75": 7326.25,
+        "p90": 10173.799999999997
+      },
+      "baseline": {
+        "name": "Steps",
+        "unit": "count",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 786,
+        "mean": 5611.141221374046,
+        "median": 5179.5,
+        "min": 5.0,
+        "max": 21053.0,
+        "stddev": 3726.5715979031766,
+        "p10": 1166.5,
+        "p25": 2931.75,
+        "p75": 7498.5,
+        "p90": 10487.0
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 26.777353963517797,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 150,
+          "mean": 6839.346666666666,
+          "median": 6541.0,
+          "min": 18.0,
+          "max": 18195.0,
+          "stddev": 4076.7312886454793,
+          "p10": 1326.8999999999999,
+          "p25": 3989.0,
+          "p75": 9504.5,
+          "p90": 12589.999999999998
+        }
+      }
+    },
+    "walking_running_distance": {
+      "name": "Walking/Running Distance",
+      "unit": "km",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 0.85646509
+      },
+      "recent_30_days": {
+        "count": 20,
+        "mean": 4.30644807202,
+        "median": 4.513811092,
+        "min": 0.015078379999999999,
+        "max": 9.84226825,
+        "stddev": 2.6966339355173323,
+        "p10": 0.8494410010000001,
+        "p25": 2.71858048,
+        "p75": 5.3801212265,
+        "p90": 8.36413863884
+      },
+      "recent_90_days": {
+        "count": 22,
+        "mean": 4.307101306381818,
+        "median": 4.513811092,
+        "min": 0.015078379999999999,
+        "max": 9.84226825,
+        "stddev": 2.5692918601025445,
+        "p10": 0.858257989,
+        "p25": 3.34988722425,
+        "p75": 5.1921666605,
+        "p90": 8.072510161699997
+      },
+      "baseline": {
+        "name": "Walking/Running Distance",
+        "unit": "km",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 787,
+        "mean": 4.384937682485324,
+        "median": 4.028674484,
+        "min": 0.00378943,
+        "max": 16.31083136,
+        "stddev": 2.9194641294958465,
+        "p10": 0.8989867839999999,
+        "p25": 2.234954565,
+        "p75": 5.911621794,
+        "p90": 8.33594969
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.017320962398837243,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 150,
+          "mean": 5.287394029342667,
+          "median": 4.865961635,
+          "min": 0.015078379999999999,
+          "max": 13.296682652,
+          "stddev": 3.188418920099298,
+          "p10": 0.985657678,
+          "p25": 3.06333372,
+          "p75": 7.3667966485,
+          "p90": 9.85500448646
+        }
+      }
+    },
+    "basal_energy": {
+      "name": "Basal Energy",
+      "unit": "kcal",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 706.287
+      },
+      "recent_30_days": {
+        "count": 25,
+        "mean": 1699.9584399999999,
+        "median": 1964.2730000000001,
+        "min": 158.515,
+        "max": 2195.913,
+        "stddev": 561.8539361574975,
+        "p10": 867.561,
+        "p25": 1223.376,
+        "p75": 2042.281,
+        "p90": 2156.6232
+      },
+      "recent_90_days": {
+        "count": 31,
+        "mean": 1617.581129032258,
+        "median": 1905.6109999999999,
+        "min": 158.515,
+        "max": 2195.913,
+        "stddev": 591.8310275358298,
+        "p10": 706.287,
+        "p25": 1215.768,
+        "p75": 2032.886,
+        "p90": 2130.009
+      },
+      "baseline": {
+        "name": "Basal Energy",
+        "unit": "kcal",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 1136,
+        "mean": 1599.8033485915494,
+        "median": 1813.034,
+        "min": 0.509,
+        "max": 2197.669,
+        "stddev": 517.7267052339384,
+        "p10": 731.383,
+        "p25": 1394.907,
+        "p75": 1946.7055,
+        "p90": 2030.7375000000002
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -4.898404549509366,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 209,
+          "mean": 1564.252081339713,
+          "median": 1827.6090000000002,
+          "min": 39.884,
+          "max": 2197.669,
+          "stddev": 565.7247329443871,
+          "p10": 645.1338000000001,
+          "p25": 1272.892,
+          "p75": 1982.8110000000001,
+          "p90": 2079.3642
+        }
+      }
+    },
+    "active_energy": {
+      "name": "Active Energy",
+      "unit": "kcal",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 66.077
+      },
+      "recent_30_days": {
+        "count": 21,
+        "mean": 484.67047619047617,
+        "median": 418.89799999999997,
+        "min": 0.153,
+        "max": 1204.74,
+        "stddev": 335.1634464154197,
+        "p10": 66.077,
+        "p25": 303.583,
+        "p75": 709.418,
+        "p90": 915.749
+      },
+      "recent_90_days": {
+        "count": 24,
+        "mean": 453.99395833333335,
+        "median": 411.4145,
+        "min": 0.153,
+        "max": 1204.74,
+        "stddev": 329.85960646449456,
+        "p10": 23.439999999999987,
+        "p25": 228.02875000000003,
+        "p75": 698.0735000000001,
+        "p90": 892.7519
+      },
+      "baseline": {
+        "name": "Active Energy",
+        "unit": "kcal",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 922,
+        "mean": 330.51883731019524,
+        "median": 313.90250000000003,
+        "min": 0.03,
+        "max": 1252.124,
+        "stddev": 252.60347934779938,
+        "p10": 2.697199999999999,
+        "p25": 115.077,
+        "p75": 493.61524999999995,
+        "p90": 662.545
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.6208864468301084,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 180,
+          "mean": 405.25098333333335,
+          "median": 393.4065,
+          "min": 0.118,
+          "max": 1204.74,
+          "stddev": 280.70162603894966,
+          "p10": 13.290199999999993,
+          "p25": 181.57975000000002,
+          "p75": 583.61225,
+          "p90": 822.5933
+        }
+      }
+    },
+    "flights_climbed": {
+      "name": "Flights Climbed",
+      "unit": "count",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 2.0
+      },
+      "recent_30_days": {
+        "count": 16,
+        "mean": 9.25,
+        "median": 8.5,
+        "min": 1.0,
+        "max": 31.0,
+        "stddev": 7.593857166596345,
+        "p10": 2.0,
+        "p25": 3.75,
+        "p75": 12.0,
+        "p90": 16.0
+      },
+      "recent_90_days": {
+        "count": 18,
+        "mean": 9.222222222222221,
+        "median": 8.5,
+        "min": 1.0,
+        "max": 31.0,
+        "stddev": 7.1665526666719614,
+        "p10": 2.0,
+        "p25": 4.25,
+        "p75": 11.75,
+        "p90": 14.800000000000004
+      },
+      "baseline": {
+        "name": "Flights Climbed",
+        "unit": "count",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-08",
+          "end": "2026-09-30"
+        },
+        "count": 674,
+        "mean": 9.531157270029674,
+        "median": 8.0,
+        "min": 1.0,
+        "max": 83.0,
+        "stddev": 7.397024189551924,
+        "p10": 2.0,
+        "p25": 4.0,
+        "p75": 13.0,
+        "p90": 20.0
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.027968628467721027,
+        "monthly_points": 57,
+        "recent_365_days": {
+          "count": 134,
+          "mean": 8.253731343283581,
+          "median": 7.0,
+          "min": 1.0,
+          "max": 31.0,
+          "stddev": 6.0569807699531,
+          "p10": 2.0,
+          "p25": 3.0,
+          "p75": 13.0,
+          "p90": 16.0
+        }
+      }
+    },
+    "exercise_time": {
+      "name": "Exercise Time",
+      "unit": "min",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 7.0
+      },
+      "recent_30_days": {
+        "count": 20,
+        "mean": 45.8,
+        "median": 42.0,
+        "min": 1.0,
+        "max": 138.0,
+        "stddev": 37.08964957050899,
+        "p10": 6.8999999999999995,
+        "p25": 12.75,
+        "p75": 73.25,
+        "p90": 86.1
+      },
+      "recent_90_days": {
+        "count": 23,
+        "mean": 42.17391304347826,
+        "median": 27.0,
+        "min": 1.0,
+        "max": 138.0,
+        "stddev": 36.01723346842963,
+        "p10": 6.2,
+        "p25": 12.5,
+        "p75": 67.0,
+        "p90": 85.80000000000001
+      },
+      "baseline": {
+        "name": "Exercise Time",
+        "unit": "min",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 816,
+        "mean": 26.118872549019606,
+        "median": 23.0,
+        "min": 1.0,
+        "max": 138.0,
+        "stddev": 20.55748992110002,
+        "p10": 4.0,
+        "p25": 11.0,
+        "p75": 37.0,
+        "p90": 52.0
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.16009412777999937,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 171,
+          "mean": 30.350877192982455,
+          "median": 27.0,
+          "min": 1.0,
+          "max": 138.0,
+          "stddev": 24.389600890111904,
+          "p10": 2.0,
+          "p25": 9.0,
+          "p75": 43.5,
+          "p90": 64.0
+        }
+      }
+    },
+    "cycling_distance": {
+      "name": "Cycling Distance",
+      "unit": "km",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 0.79288878
+      },
+      "recent_30_days": {
+        "count": 8,
+        "mean": 2.1653785906348992,
+        "median": 1.0244011100000001,
+        "min": 0.7360060655,
+        "max": 7.545058082,
+        "stddev": 2.342085699853023,
+        "p10": 0.7758239656499999,
+        "p25": 0.8392212075000001,
+        "p75": 2.387371148404799,
+        "p90": 4.534086455791435
+      },
+      "recent_90_days": {
+        "count": 9,
+        "mean": 2.0980645672310216,
+        "median": 1.16828802,
+        "min": 0.7360060655,
+        "max": 7.545058082,
+        "stddev": 2.2001080307556222,
+        "p10": 0.7815122371000001,
+        "p25": 0.85466535,
+        "p75": 2.10193818302,
+        "p90": 4.103947652047356
+      },
+      "baseline": {
+        "name": "Cycling Distance",
+        "unit": "km",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-21",
+          "end": "2026-09-29"
+        },
+        "count": 119,
+        "mean": 2.902329412430128,
+        "median": 1.9629918,
+        "min": 0.0199988,
+        "max": 27.8630704123,
+        "stddev": 3.2154189504511375,
+        "p10": 0.7841072594,
+        "p25": 1.0736272475000002,
+        "p75": 3.7465737045,
+        "p90": 5.729766118395361
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.06613244251289949,
+        "monthly_points": 30,
+        "recent_365_days": {
+          "count": 59,
+          "mean": 3.230160337817034,
+          "median": 2.862259336002451,
+          "min": 0.40681876100000003,
+          "max": 9.261203762093528,
+          "stddev": 2.236070999815589,
+          "p10": 0.9454117200000001,
+          "p25": 1.5431533175553636,
+          "p75": 4.138354862751701,
+          "p90": 6.376214130400001
+        }
+      }
+    },
+    "resting_heart_rate": {
+      "name": "Resting Heart Rate",
+      "unit": "count/min",
+      "aggregation": "latest",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 75.0
+      },
+      "recent_30_days": {
+        "count": 17,
+        "mean": 66.23529411764706,
+        "median": 67.0,
+        "min": 52.0,
+        "max": 75.0,
+        "stddev": 5.728540518368377,
+        "p10": 61.0,
+        "p25": 63.0,
+        "p75": 69.0,
+        "p90": 73.4
+      },
+      "recent_90_days": {
+        "count": 18,
+        "mean": 65.72222222222223,
+        "median": 66.5,
+        "min": 52.0,
+        "max": 75.0,
+        "stddev": 5.9685997525831755,
+        "p10": 57.699999999999996,
+        "p25": 63.0,
+        "p75": 68.75,
+        "p90": 73.30000000000001
+      },
+      "baseline": {
+        "name": "Resting Heart Rate",
+        "unit": "count/min",
+        "aggregation": "latest",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 629,
+        "mean": 68.0047694753577,
+        "median": 67.0,
+        "min": 46.0,
+        "max": 104.0,
+        "stddev": 7.733106273024753,
+        "p10": 58.0,
+        "p25": 63.0,
+        "p75": 72.0,
+        "p90": 78.0
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.02113041223749028,
+        "monthly_points": 57,
+        "recent_365_days": {
+          "count": 118,
+          "mean": 66.61016949152543,
+          "median": 67.0,
+          "min": 52.0,
+          "max": 89.0,
+          "stddev": 6.882448752132336,
+          "p10": 57.0,
+          "p25": 63.0,
+          "p75": 71.0,
+          "p90": 74.0
+        }
+      }
+    },
+    "vo2_max": {
+      "name": "VO2 Max",
+      "unit": "mL/min/kg",
+      "aggregation": "latest",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 38.51
+      },
+      "recent_30_days": {
+        "count": 2,
+        "mean": 39.379999999999995,
+        "median": 39.379999999999995,
+        "min": 38.51,
+        "max": 40.25,
+        "stddev": 1.230365799264594,
+        "p10": 38.684,
+        "p25": 38.945,
+        "p75": 39.815,
+        "p90": 40.076
+      },
+      "recent_90_days": {
+        "count": 2,
+        "mean": 39.379999999999995,
+        "median": 39.379999999999995,
+        "min": 38.51,
+        "max": 40.25,
+        "stddev": 1.230365799264594,
+        "p10": 38.684,
+        "p25": 38.945,
+        "p75": 39.815,
+        "p90": 40.076
+      },
+      "baseline": {
+        "name": "VO2 Max",
+        "unit": "mL/min/kg",
+        "aggregation": "latest",
+        "period": {
+          "start": "2022-01-02",
+          "end": "2026-09-29"
+        },
+        "count": 101,
+        "mean": 41.457029702970296,
+        "median": 41.37,
+        "min": 36.25,
+        "max": 47.89,
+        "stddev": 2.3598951436682336,
+        "p10": 38.51,
+        "p25": 39.57,
+        "p75": 42.95,
+        "p90": 45.13
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.05430437580437581,
+        "monthly_points": 36,
+        "recent_365_days": {
+          "count": 34,
+          "mean": 41.11735294117647,
+          "median": 40.725,
+          "min": 38.07,
+          "max": 45.13,
+          "stddev": 1.8431927320319303,
+          "p10": 39.012,
+          "p25": 40.0325,
+          "p75": 42.01,
+          "p90": 44.143
+        }
+      }
+    },
+    "walking_heart_rate": {
+      "name": "Walking Heart Rate",
+      "unit": "count/min",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 102.0
+      },
+      "recent_30_days": {
+        "count": 17,
+        "mean": 96.20588235294117,
+        "median": 95.0,
+        "min": 83.0,
+        "max": 109.0,
+        "stddev": 6.504947212337247,
+        "p10": 90.0,
+        "p25": 92.5,
+        "p75": 101.0,
+        "p90": 103.6
+      },
+      "recent_90_days": {
+        "count": 19,
+        "mean": 96.44736842105263,
+        "median": 95.0,
+        "min": 83.0,
+        "max": 111.0,
+        "stddev": 7.449635965830264,
+        "p10": 89.19999999999999,
+        "p25": 92.25,
+        "p75": 101.5,
+        "p90": 106.6
+      },
+      "baseline": {
+        "name": "Walking Heart Rate",
+        "unit": "count/min",
+        "aggregation": "median",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 652,
+        "mean": 101.34509202453988,
+        "median": 101.0,
+        "min": 72.0,
+        "max": 133.5,
+        "stddev": 10.087737555718556,
+        "p10": 89.0,
+        "p25": 95.0,
+        "p75": 107.125,
+        "p90": 113.94999999999999
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.005483096988526255,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 112,
+          "mean": 98.17410714285714,
+          "median": 97.75,
+          "min": 74.0,
+          "max": 120.0,
+          "stddev": 8.309798249258037,
+          "p10": 88.55,
+          "p25": 93.0,
+          "p75": 103.25,
+          "p90": 108.9
+        }
+      }
+    },
+    "environmental_audio_exposure": {
+      "name": "Environmental Audio Exposure",
+      "unit": "dBASPL",
+      "aggregation": "median",
+      "latest": {
+        "date": "2023-09-12",
+        "value": 62.54735
+      },
+      "recent_30_days": {
+        "count": 6,
+        "mean": 66.4565,
+        "median": 67.47030000000001,
+        "min": 56.5809,
+        "max": 72.7398,
+        "stddev": 6.079093405681477,
+        "p10": 59.564125000000004,
+        "p25": 63.656962500000006,
+        "p75": 70.9364625,
+        "p90": 72.335075
+      },
+      "recent_90_days": {
+        "count": 9,
+        "mean": 67.49551666666667,
+        "median": 67.9548,
+        "min": 56.5809,
+        "max": 72.7398,
+        "stddev": 5.253090859020527,
+        "p10": 61.35406,
+        "p25": 66.2521,
+        "p75": 71.27155,
+        "p90": 72.09224
+      },
+      "baseline": {
+        "name": "Environmental Audio Exposure",
+        "unit": "dBASPL",
+        "aggregation": "median",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2023-09-12"
+        },
+        "count": 216,
+        "mean": 67.76135347222223,
+        "median": 68.0938,
+        "min": 38.8155,
+        "max": 83.09495,
+        "stddev": 6.185206407226804,
+        "p10": 62.44905,
+        "p25": 65.61590000000001,
+        "p75": 70.88145,
+        "p90": 74.244275
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 0.3476771978021975,
+        "monthly_points": 13,
+        "recent_365_days": {
+          "count": 21,
+          "mean": 69.99584285714286,
+          "median": 69.1134,
+          "min": 56.5809,
+          "max": 83.09495,
+          "stddev": 5.90452029362432,
+          "p10": 63.285,
+          "p25": 66.9858,
+          "p75": 72.7398,
+          "p90": 73.982
+        }
+      }
+    },
+    "headphone_audio_exposure": {
+      "name": "Headphone Audio Exposure",
+      "unit": "dBASPL",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-28",
+        "value": 56.3004
+      },
+      "recent_30_days": {
+        "count": 1,
+        "mean": 56.3004,
+        "median": 56.3004,
+        "min": 56.3004,
+        "max": 56.3004,
+        "stddev": 0.0,
+        "p10": 56.3004,
+        "p25": 56.3004,
+        "p75": 56.3004,
+        "p90": 56.3004
+      },
+      "recent_90_days": {
+        "count": 1,
+        "mean": 56.3004,
+        "median": 56.3004,
+        "min": 56.3004,
+        "max": 56.3004,
+        "stddev": 0.0,
+        "p10": 56.3004,
+        "p25": 56.3004,
+        "p75": 56.3004,
+        "p90": 56.3004
+      },
+      "baseline": {
+        "name": "Headphone Audio Exposure",
+        "unit": "dBASPL",
+        "aggregation": "median",
+        "period": {
+          "start": "2021-11-06",
+          "end": "2026-09-28"
+        },
+        "count": 23,
+        "mean": 41.898010195652176,
+        "median": 55.60595,
+        "min": 0.0,
+        "max": 80.45945,
+        "stddev": 28.887026389262964,
+        "p10": 0.0,
+        "p25": 2.26944225,
+        "p75": 58.9885,
+        "p90": 71.07469999999999
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.33653471838235294,
+        "monthly_points": 16,
+        "recent_365_days": {
+          "count": 4,
+          "mean": 56.482875,
+          "median": 56.6574,
+          "min": 54.1936,
+          "max": 58.4231,
+          "stddev": 1.762674958455659,
+          "p10": 54.82563999999999,
+          "p25": 55.773700000000005,
+          "p75": 57.366575000000005,
+          "p90": 58.00049
+        }
+      }
+    },
+    "stand_time": {
+      "name": "Stand Time",
+      "unit": "min",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 14.0
+      },
+      "recent_30_days": {
+        "count": 20,
+        "mean": 89.35,
+        "median": 90.5,
+        "min": 3.0,
+        "max": 198.0,
+        "stddev": 56.096040764689306,
+        "p10": 18.5,
+        "p25": 38.5,
+        "p75": 125.75,
+        "p90": 154.10000000000002
+      },
+      "recent_90_days": {
+        "count": 22,
+        "mean": 88.9090909090909,
+        "median": 90.5,
+        "min": 3.0,
+        "max": 198.0,
+        "stddev": 53.6815203557577,
+        "p10": 19.2,
+        "p25": 48.25,
+        "p75": 124.25,
+        "p90": 153.9
+      },
+      "baseline": {
+        "name": "Stand Time",
+        "unit": "min",
+        "aggregation": "sum",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 774,
+        "mean": 84.19250645994832,
+        "median": 77.5,
+        "min": 1.0,
+        "max": 341.0,
+        "stddev": 55.68222438040844,
+        "p10": 21.0,
+        "p25": 42.0,
+        "p75": 110.0,
+        "p90": 161.0
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.014396013411670626,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 147,
+          "mean": 95.98639455782313,
+          "median": 85.0,
+          "min": 3.0,
+          "max": 289.0,
+          "stddev": 59.519996224885475,
+          "p10": 28.200000000000003,
+          "p25": 51.5,
+          "p75": 125.5,
+          "p90": 179.8
+        }
+      }
+    },
+    "running_stride_length": {
+      "name": "Running Stride Length",
+      "unit": "m",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 0.95
+      },
+      "recent_30_days": {
+        "count": 2,
+        "mean": 0.905,
+        "median": 0.905,
+        "min": 0.86,
+        "max": 0.95,
+        "stddev": 0.06363961030678926,
+        "p10": 0.869,
+        "p25": 0.8825000000000001,
+        "p75": 0.9274999999999999,
+        "p90": 0.941
+      },
+      "recent_90_days": {
+        "count": 2,
+        "mean": 0.905,
+        "median": 0.905,
+        "min": 0.86,
+        "max": 0.95,
+        "stddev": 0.06363961030678926,
+        "p10": 0.869,
+        "p25": 0.8825000000000001,
+        "p75": 0.9274999999999999,
+        "p90": 0.941
+      },
+      "baseline": {
+        "name": "Running Stride Length",
+        "unit": "m",
+        "aggregation": "median",
+        "period": {
+          "start": "2025-09-10",
+          "end": "2026-09-29"
+        },
+        "count": 24,
+        "mean": 0.940625,
+        "median": 0.945,
+        "min": 0.78,
+        "max": 1.1,
+        "stddev": 0.08140495257874565,
+        "p10": 0.839,
+        "p25": 0.8875,
+        "p75": 0.99125,
+        "p90": 1.02
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.007083333333333329,
+        "monthly_points": 8,
+        "recent_365_days": {
+          "count": 21,
+          "mean": 0.9311904761904762,
+          "median": 0.94,
+          "min": 0.78,
+          "max": 1.1,
+          "stddev": 0.08276328838779852,
+          "p10": 0.83,
+          "p25": 0.88,
+          "p75": 0.98,
+          "p90": 1.02
+        }
+      }
+    },
+    "running_vertical_oscillation": {
+      "name": "Running Vertical Oscillation",
+      "unit": "cm",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 9.9
+      },
+      "recent_30_days": {
+        "count": 2,
+        "mean": 9.8,
+        "median": 9.8,
+        "min": 9.7,
+        "max": 9.9,
+        "stddev": 0.14142135623731025,
+        "p10": 9.72,
+        "p25": 9.75,
+        "p75": 9.850000000000001,
+        "p90": 9.879999999999999
+      },
+      "recent_90_days": {
+        "count": 2,
+        "mean": 9.8,
+        "median": 9.8,
+        "min": 9.7,
+        "max": 9.9,
+        "stddev": 0.14142135623731025,
+        "p10": 9.72,
+        "p25": 9.75,
+        "p75": 9.850000000000001,
+        "p90": 9.879999999999999
+      },
+      "baseline": {
+        "name": "Running Vertical Oscillation",
+        "unit": "cm",
+        "aggregation": "median",
+        "period": {
+          "start": "2025-09-10",
+          "end": "2026-09-29"
+        },
+        "count": 24,
+        "mean": 10.116666666666667,
+        "median": 10.0,
+        "min": 9.0,
+        "max": 11.1,
+        "stddev": 0.6140858647415379,
+        "p10": 9.5,
+        "p25": 9.7,
+        "p75": 10.649999999999999,
+        "p90": 10.97
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.23749999999999996,
+        "monthly_points": 8,
+        "recent_365_days": {
+          "count": 21,
+          "mean": 10.014285714285714,
+          "median": 9.9,
+          "min": 9.0,
+          "max": 11.1,
+          "stddev": 0.5841966400842394,
+          "p10": 9.5,
+          "p25": 9.7,
+          "p75": 10.3,
+          "p90": 10.9
+        }
+      }
+    },
+    "running_ground_contact_time": {
+      "name": "Running Ground Contact Time",
+      "unit": "ms",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 326.0
+      },
+      "recent_30_days": {
+        "count": 2,
+        "mean": 313.0,
+        "median": 313.0,
+        "min": 300.0,
+        "max": 326.0,
+        "stddev": 18.384776310850235,
+        "p10": 302.6,
+        "p25": 306.5,
+        "p75": 319.5,
+        "p90": 323.40000000000003
+      },
+      "recent_90_days": {
+        "count": 2,
+        "mean": 313.0,
+        "median": 313.0,
+        "min": 300.0,
+        "max": 326.0,
+        "stddev": 18.384776310850235,
+        "p10": 302.6,
+        "p25": 306.5,
+        "p75": 319.5,
+        "p90": 323.40000000000003
+      },
+      "baseline": {
+        "name": "Running Ground Contact Time",
+        "unit": "ms",
+        "aggregation": "median",
+        "period": {
+          "start": "2025-09-10",
+          "end": "2026-09-29"
+        },
+        "count": 24,
+        "mean": 284.0416666666667,
+        "median": 278.5,
+        "min": 266.0,
+        "max": 326.0,
+        "stddev": 14.375338685361141,
+        "p10": 271.3,
+        "p25": 274.0,
+        "p75": 292.0,
+        "p90": 301.4
+      },
+      "trend": {
+        "direction": "increasing",
+        "monthly_slope": 3.4226190476190474,
+        "monthly_points": 8,
+        "recent_365_days": {
+          "count": 21,
+          "mean": 285.42857142857144,
+          "median": 281.0,
+          "min": 266.0,
+          "max": 326.0,
+          "stddev": 14.861263164924537,
+          "p10": 271.0,
+          "p25": 276.0,
+          "p75": 295.0,
+          "p90": 302.0
+        }
+      }
+    },
+    "heart_rate_recovery": {
+      "name": "Heart Rate Recovery (1 min)",
+      "unit": "count/min",
+      "aggregation": "latest",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 28.2021
+      },
+      "recent_30_days": {
+        "count": 2,
+        "mean": 28.677599999999998,
+        "median": 28.677599999999998,
+        "min": 28.2021,
+        "max": 29.1531,
+        "stddev": 0.6724585489084045,
+        "p10": 28.297200000000004,
+        "p25": 28.43985,
+        "p75": 28.91535,
+        "p90": 29.058
+      },
+      "recent_90_days": {
+        "count": 2,
+        "mean": 28.677599999999998,
+        "median": 28.677599999999998,
+        "min": 28.2021,
+        "max": 29.1531,
+        "stddev": 0.6724585489084045,
+        "p10": 28.297200000000004,
+        "p25": 28.43985,
+        "p75": 28.91535,
+        "p90": 29.058
+      },
+      "baseline": {
+        "name": "Heart Rate Recovery (1 min)",
+        "unit": "count/min",
+        "aggregation": "latest",
+        "period": {
+          "start": "2026-03-12",
+          "end": "2026-09-29"
+        },
+        "count": 16,
+        "mean": 31.454975,
+        "median": 30.872700000000002,
+        "min": 27.4674,
+        "max": 34.978,
+        "stddev": 2.3386020851497302,
+        "p10": 28.677599999999998,
+        "p25": 30.095575000000004,
+        "p75": 33.248625,
+        "p90": 34.490899999999996
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.343095000000001,
+        "monthly_points": 4,
+        "recent_365_days": {
+          "count": 16,
+          "mean": 31.454975,
+          "median": 30.872700000000002,
+          "min": 27.4674,
+          "max": 34.978,
+          "stddev": 2.3386020851497302,
+          "p10": 28.677599999999998,
+          "p25": 30.095575000000004,
+          "p75": 33.248625,
+          "p90": 34.490899999999996
+        }
+      }
+    },
+    "running_power": {
+      "name": "Running Power",
+      "unit": "W",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 123.0
+      },
+      "recent_30_days": {
+        "count": 2,
+        "mean": 162.5,
+        "median": 162.5,
+        "min": 123.0,
+        "max": 202.0,
+        "stddev": 55.86143571373726,
+        "p10": 130.9,
+        "p25": 142.75,
+        "p75": 182.25,
+        "p90": 194.10000000000002
+      },
+      "recent_90_days": {
+        "count": 2,
+        "mean": 162.5,
+        "median": 162.5,
+        "min": 123.0,
+        "max": 202.0,
+        "stddev": 55.86143571373726,
+        "p10": 130.9,
+        "p25": 142.75,
+        "p75": 182.25,
+        "p90": 194.10000000000002
+      },
+      "baseline": {
+        "name": "Running Power",
+        "unit": "W",
+        "aggregation": "median",
+        "period": {
+          "start": "2025-09-10",
+          "end": "2026-09-29"
+        },
+        "count": 24,
+        "mean": 205.58333333333334,
+        "median": 212.5,
+        "min": 83.0,
+        "max": 257.0,
+        "stddev": 37.55102808372798,
+        "p10": 182.2,
+        "p25": 199.0,
+        "p75": 221.5,
+        "p90": 242.2
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -1.0833333333333333,
+        "monthly_points": 8,
+        "recent_365_days": {
+          "count": 21,
+          "mean": 211.28571428571428,
+          "median": 216.0,
+          "min": 123.0,
+          "max": 257.0,
+          "stddev": 28.910452879785293,
+          "p10": 192.0,
+          "p25": 201.0,
+          "p75": 223.0,
+          "p90": 250.0
+        }
+      }
+    },
+    "running_speed": {
+      "name": "Running Speed",
+      "unit": "km/hr",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-29",
+        "value": 4.883655
+      },
+      "recent_30_days": {
+        "count": 2,
+        "mean": 6.593187500000001,
+        "median": 6.593187500000001,
+        "min": 4.883655,
+        "max": 8.30272,
+        "stddev": 2.4176440468175837,
+        "p10": 5.2255615,
+        "p25": 5.73842125,
+        "p75": 7.447953750000001,
+        "p90": 7.9608135
+      },
+      "recent_90_days": {
+        "count": 2,
+        "mean": 6.593187500000001,
+        "median": 6.593187500000001,
+        "min": 4.883655,
+        "max": 8.30272,
+        "stddev": 2.4176440468175837,
+        "p10": 5.2255615,
+        "p25": 5.73842125,
+        "p75": 7.447953750000001,
+        "p90": 7.9608135
+      },
+      "baseline": {
+        "name": "Running Speed",
+        "unit": "km/hr",
+        "aggregation": "median",
+        "period": {
+          "start": "2025-09-10",
+          "end": "2026-09-29"
+        },
+        "count": 24,
+        "mean": 8.627463958333333,
+        "median": 9.00805,
+        "min": 4.307425,
+        "max": 10.67225,
+        "stddev": 1.4858288345705433,
+        "p10": 7.472815,
+        "p25": 8.277628750000002,
+        "p75": 9.27059875,
+        "p90": 10.135487999999999
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.1420667857142856,
+        "monthly_points": 8,
+        "recent_365_days": {
+          "count": 21,
+          "mean": 8.792775714285714,
+          "median": 8.96768,
+          "min": 4.883655,
+          "max": 10.67225,
+          "stddev": 1.2486030859026875,
+          "p10": 7.87542,
+          "p25": 8.30272,
+          "p75": 9.28825,
+          "p90": 10.4526
+        }
+      }
+    },
+    "time_in_daylight": {
+      "name": "Time in Daylight",
+      "unit": "min",
+      "aggregation": "sum",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 17.0
+      },
+      "recent_30_days": {
+        "count": 16,
+        "mean": 59.25,
+        "median": 63.5,
+        "min": 14.0,
+        "max": 114.0,
+        "stddev": 33.17730147756646,
+        "p10": 20.0,
+        "p25": 30.0,
+        "p75": 85.0,
+        "p90": 96.5
+      },
+      "recent_90_days": {
+        "count": 18,
+        "mean": 56.27777777777778,
+        "median": 50.0,
+        "min": 14.0,
+        "max": 114.0,
+        "stddev": 32.4740721111031,
+        "p10": 21.2,
+        "p25": 26.0,
+        "p75": 81.25,
+        "p90": 96.3
+      },
+      "baseline": {
+        "name": "Time in Daylight",
+        "unit": "min",
+        "aggregation": "sum",
+        "period": {
+          "start": "2024-07-10",
+          "end": "2026-09-30"
+        },
+        "count": 240,
+        "mean": 52.795833333333334,
+        "median": 44.0,
+        "min": 1.0,
+        "max": 216.0,
+        "stddev": 39.19808059478426,
+        "p10": 10.0,
+        "p25": 21.0,
+        "p75": 80.0,
+        "p90": 103.19999999999999
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.5158730158730158,
+        "monthly_points": 27,
+        "recent_365_days": {
+          "count": 111,
+          "mean": 42.810810810810814,
+          "median": 33.0,
+          "min": 1.0,
+          "max": 198.0,
+          "stddev": 33.61669323241154,
+          "p10": 10.0,
+          "p25": 19.0,
+          "p75": 61.5,
+          "p90": 84.0
+        }
+      }
+    },
+    "hrv": {
+      "name": "Heart Rate Variability (SDNN)",
+      "unit": "ms",
+      "aggregation": "median",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 44.9684
+      },
+      "recent_30_days": {
+        "count": 16,
+        "mean": 49.019346875,
+        "median": 46.758700000000005,
+        "min": 30.434800000000003,
+        "max": 97.43505,
+        "stddev": 15.191266117087023,
+        "p10": 36.4017,
+        "p25": 40.578975,
+        "p75": 52.60833749999999,
+        "p90": 57.952325
+      },
+      "recent_90_days": {
+        "count": 18,
+        "mean": 49.01166388888889,
+        "median": 46.758700000000005,
+        "min": 27.9524,
+        "max": 97.43505,
+        "stddev": 15.984261015051517,
+        "p10": 33.290729999999996,
+        "p25": 39.697125,
+        "p75": 52.701012500000004,
+        "p90": 61.96712500000001
+      },
+      "baseline": {
+        "name": "Heart Rate Variability (SDNN)",
+        "unit": "ms",
+        "aggregation": "median",
+        "period": {
+          "start": "2021-11-05",
+          "end": "2026-09-30"
+        },
+        "count": 699,
+        "mean": 46.7652104434907,
+        "median": 46.0309,
+        "min": 10.9223,
+        "max": 109.07900000000001,
+        "stddev": 15.483240603820883,
+        "p10": 28.22578,
+        "p25": 36.6366,
+        "p75": 55.30815,
+        "p90": 65.50680000000003
+      },
+      "trend": {
+        "direction": "decreasing",
+        "monthly_slope": -0.023949822356885808,
+        "monthly_points": 58,
+        "recent_365_days": {
+          "count": 138,
+          "mean": 49.37613949275362,
+          "median": 47.456575,
+          "min": 16.6441,
+          "max": 109.07900000000001,
+          "stddev": 17.17584275874352,
+          "p10": 30.79453,
+          "p25": 37.198875,
+          "p75": 58.517787500000004,
+          "p90": 71.11306
+        }
+      }
+    }
+  },
+  "body_composition": {
+    "bmi": {
+      "name": "BMI",
+      "unit": "count",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 26.892,
+        "source": "OKOK·국제판"
+      },
+      "history": [
+        {
+          "date": "2019-12-09",
+          "value": 24.23,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-12",
+          "value": 24.29,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-17",
+          "value": 24.57,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-20",
+          "value": 24.64,
+          "source": "InBody"
+        },
+        {
+          "date": "2020-01-01",
+          "value": 24.54,
+          "source": "InBody"
+        },
+        {
+          "date": "2022-08-19",
+          "value": 26.1,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-20",
+          "value": 25.59,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-22",
+          "value": 25.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-01-23",
+          "value": 24.99,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-05",
+          "value": 25.69,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-12",
+          "value": 25.59,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-19",
+          "value": 25.72,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-03-14",
+          "value": 25.91,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-04-04",
+          "value": 25.85,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-03-12",
+          "value": 27.5464,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-13",
+          "value": 27.0516,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-14",
+          "value": 27.2272,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-16",
+          "value": 27.0995,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 27.5304,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-18",
+          "value": 27.3229,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-19",
+          "value": 27.1952,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-20",
+          "value": 27.1633,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-21",
+          "value": 27.2591,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-22",
+          "value": 27.0357,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-24",
+          "value": 27.275,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-25",
+          "value": 26.892,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-26",
+          "value": 26.9878,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-27",
+          "value": 27.2112,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-28",
+          "value": 26.9718,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-29",
+          "value": 26.892,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-30",
+          "value": 27.0357,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 26.8761,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-01",
+          "value": 26.7643,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 26.6367,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-03",
+          "value": 26.7643,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-04",
+          "value": 26.7803,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-05",
+          "value": 26.5728,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-06",
+          "value": 26.5569,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 26.8441,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-08",
+          "value": 26.7484,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 26.9239,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-10",
+          "value": 26.892,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-11",
+          "value": 26.7963,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-12",
+          "value": 26.6845,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-13",
+          "value": 27.1314,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 27.0197,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-15",
+          "value": 26.7324,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 27.0037,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-17",
+          "value": 26.6047,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-18",
+          "value": 26.2536,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-19",
+          "value": 26.7005,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-21",
+          "value": 26.509,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 26.7324,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 26.8601,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-06",
+          "value": 26.9399,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-09",
+          "value": 26.11,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-08-25",
+          "value": 27.0,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-05",
+          "value": 26.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-12",
+          "value": 26.7324,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-15",
+          "value": 27.09,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-18",
+          "value": 27.09,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-23",
+          "value": 27.09,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-27",
+          "value": 27.5623,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-28",
+          "value": 27.03,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-30",
+          "value": 26.892,
+          "source": "OKOK·국제판"
+        }
+      ]
+    },
+    "body_mass": {
+      "name": "Body Mass",
+      "unit": "kg",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 84.25,
+        "source": "OKOK·국제판"
+      },
+      "history": [
+        {
+          "date": "2019-12-09",
+          "value": 76.8,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-12",
+          "value": 76.1,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-17",
+          "value": 77.0,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-20",
+          "value": 77.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2020-01-01",
+          "value": 76.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2021-02-03",
+          "value": 78.0,
+          "source": "건강"
+        },
+        {
+          "date": "2022-08-19",
+          "value": 81.8,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-20",
+          "value": 80.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-22",
+          "value": 79.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-01-23",
+          "value": 78.3,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-05",
+          "value": 80.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-12",
+          "value": 80.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-19",
+          "value": 80.6,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-03-14",
+          "value": 81.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-04-04",
+          "value": 81.0,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-06-21",
+          "value": 80.0,
+          "source": "건강"
+        },
+        {
+          "date": "2026-03-12",
+          "value": 86.3,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-13",
+          "value": 84.75,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-14",
+          "value": 85.3,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-16",
+          "value": 84.9,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 86.25,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-18",
+          "value": 85.6,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-19",
+          "value": 85.2,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-20",
+          "value": 85.1,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-21",
+          "value": 85.4,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-22",
+          "value": 84.7,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-24",
+          "value": 85.45,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-25",
+          "value": 84.25,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-26",
+          "value": 84.55,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-27",
+          "value": 85.25,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-28",
+          "value": 84.5,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-29",
+          "value": 84.25,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-30",
+          "value": 84.7,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 84.2,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-01",
+          "value": 83.85,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 83.45,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-03",
+          "value": 83.85,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-04",
+          "value": 83.9,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-05",
+          "value": 83.25,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-06",
+          "value": 83.2,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 84.1,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-08",
+          "value": 83.8,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 84.35,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-10",
+          "value": 84.25,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-11",
+          "value": 83.95,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-12",
+          "value": 83.6,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-13",
+          "value": 85.0,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 84.65,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-15",
+          "value": 83.75,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 84.6,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-17",
+          "value": 83.35,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-18",
+          "value": 82.25,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-19",
+          "value": 83.65,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-21",
+          "value": 83.05,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 83.75,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 84.15,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-06",
+          "value": 84.4,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-09",
+          "value": 81.8,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-07-30",
+          "value": 82.0,
+          "source": "Hevy"
+        },
+        {
+          "date": "2026-08-25",
+          "value": 84.6,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-05",
+          "value": 84.3,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-12",
+          "value": 83.75,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-15",
+          "value": 84.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-18",
+          "value": 84.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-23",
+          "value": 84.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-27",
+          "value": 86.35,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-28",
+          "value": 84.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-30",
+          "value": 84.25,
+          "source": "OKOK·국제판"
+        }
+      ]
+    },
+    "body_fat": {
+      "name": "Body Fat",
+      "unit": "%",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 25.9691,
+        "source": "OKOK·국제판"
+      },
+      "history": [
+        {
+          "date": "2019-12-09",
+          "value": 14.499999999999998,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-12",
+          "value": 14.399999999999999,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-17",
+          "value": 17.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-20",
+          "value": 16.400000000000002,
+          "source": "InBody"
+        },
+        {
+          "date": "2020-01-01",
+          "value": 16.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2022-08-19",
+          "value": 24.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-20",
+          "value": 22.8,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-22",
+          "value": 22.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-01-23",
+          "value": 21.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-05",
+          "value": 21.3,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-12",
+          "value": 20.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-19",
+          "value": 22.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-03-14",
+          "value": 19.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-04-04",
+          "value": 19.900000000000002,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-03-12",
+          "value": 26.807599999999997,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-13",
+          "value": 26.161099999999998,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-14",
+          "value": 26.3932,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-16",
+          "value": 26.224700000000002,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 26.787100000000002,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-18",
+          "value": 26.5185,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-19",
+          "value": 26.351200000000002,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-20",
+          "value": 26.3091,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-21",
+          "value": 26.4351,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-22",
+          "value": 26.1398,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-24",
+          "value": 26.456000000000003,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-25",
+          "value": 25.9474,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-26",
+          "value": 26.0759,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-27",
+          "value": 26.3722,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-28",
+          "value": 26.0546,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-29",
+          "value": 25.9474,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-30",
+          "value": 26.1398,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 25.925900000000002,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-01",
+          "value": 25.7747,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 25.600299999999997,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-03",
+          "value": 25.7747,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-04",
+          "value": 25.796400000000002,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-05",
+          "value": 25.512400000000003,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-06",
+          "value": 25.4904,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 25.8828,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-08",
+          "value": 25.752999999999997,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 25.990299999999998,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-10",
+          "value": 25.9474,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-11",
+          "value": 25.818,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-12",
+          "value": 25.665900000000004,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-13",
+          "value": 26.2669,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 26.1185,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-15",
+          "value": 25.731199999999998,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 26.097199999999997,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-17",
+          "value": 25.5564,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-18",
+          "value": 25.066899999999997,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-19",
+          "value": 25.687700000000003,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-21",
+          "value": 25.424200000000003,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 25.731199999999998,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 25.9044,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-06",
+          "value": 26.033499999999997,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-09",
+          "value": 24.885199999999998,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-08-25",
+          "value": 21.8,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-05",
+          "value": 20.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-12",
+          "value": 25.7531,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-15",
+          "value": 20.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-18",
+          "value": 20.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-23",
+          "value": 19.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-27",
+          "value": 26.8493,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-28",
+          "value": 20.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-30",
+          "value": 25.9691,
+          "source": "OKOK·국제판"
+        }
+      ]
+    },
+    "lean_body_mass": {
+      "name": "Lean Body Mass",
+      "unit": "kg",
+      "latest": {
+        "date": "2026-09-30",
+        "value": 62.371,
+        "source": "OKOK·국제판"
+      },
+      "history": [
+        {
+          "date": "2019-12-09",
+          "value": 65.6,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-12",
+          "value": 65.1,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-17",
+          "value": 63.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2019-12-20",
+          "value": 64.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2020-01-01",
+          "value": 64.1,
+          "source": "InBody"
+        },
+        {
+          "date": "2022-08-19",
+          "value": 61.6,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-20",
+          "value": 61.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2023-12-22",
+          "value": 61.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-01-23",
+          "value": 61.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-05",
+          "value": 63.4,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-12",
+          "value": 63.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-02-19",
+          "value": 62.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-03-14",
+          "value": 65.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2024-04-04",
+          "value": 64.9,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-03-12",
+          "value": 63.165,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-13",
+          "value": 62.5785,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-14",
+          "value": 62.7866,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-16",
+          "value": 62.6353,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 63.1461,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-18",
+          "value": 62.9001,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-19",
+          "value": 62.7488,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-20",
+          "value": 62.7109,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-21",
+          "value": 62.8245,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-22",
+          "value": 62.5596,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-24",
+          "value": 62.8434,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-25",
+          "value": 62.3893,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-26",
+          "value": 62.5028,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-27",
+          "value": 62.7677,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-28",
+          "value": 62.4839,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-29",
+          "value": 62.3893,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-30",
+          "value": 62.5596,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 62.3704,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-01",
+          "value": 62.2379,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 62.0866,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-03",
+          "value": 62.2379,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-04",
+          "value": 62.2569,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-05",
+          "value": 62.0109,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-06",
+          "value": 61.992,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 62.3325,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-08",
+          "value": 62.219,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 62.4271,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-10",
+          "value": 62.3893,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-11",
+          "value": 62.2758,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-12",
+          "value": 62.1433,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-13",
+          "value": 62.6731,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 62.5407,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-15",
+          "value": 62.2001,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 62.5217,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-17",
+          "value": 62.0487,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-18",
+          "value": 61.6325,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-19",
+          "value": 62.1623,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-21",
+          "value": 61.9352,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 62.2001,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 62.3515,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-06",
+          "value": 62.4278,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-05-09",
+          "value": 61.4439,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-08-25",
+          "value": 66.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-05",
+          "value": 66.7,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-12",
+          "value": 62.1818,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-15",
+          "value": 67.5,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-18",
+          "value": 67.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-23",
+          "value": 68.6,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-27",
+          "value": 63.1656,
+          "source": "OKOK·국제판"
+        },
+        {
+          "date": "2026-09-28",
+          "value": 67.2,
+          "source": "InBody"
+        },
+        {
+          "date": "2026-09-30",
+          "value": 62.371,
+          "source": "OKOK·국제판"
+        }
+      ]
+    }
+  },
+  "sleep": {
+    "metric": "nightly_sleep_duration",
+    "unit": "hours",
+    "period": {
+      "start": "2023-06-18",
+      "end": "2023-06-18"
+    },
+    "count": 1,
+    "summary": {
+      "count": 1,
+      "mean": 1.4416666666666667,
+      "median": 1.4416666666666667,
+      "min": 1.4416666666666667,
+      "max": 1.4416666666666667,
+      "stddev": 0.0,
+      "p10": 1.4416666666666667,
+      "p25": 1.4416666666666667,
+      "p75": 1.4416666666666667,
+      "p90": 1.4416666666666667
+    },
+    "latest": {
+      "date": "2023-06-18",
+      "start": "2023-06-18T05:02:57+09:00",
+      "end": "2023-06-18T06:29:27+09:00",
+      "duration_hours": 1.4416666666666667
+    },
+    "note": "Sleep data is primarily InBed records; detailed sleep-stage data may be sparse."
+  },
+  "workouts": {
+    "total_workouts": 115,
+    "by_activity": {
+      "Cycling": {
+        "count": 15,
+        "duration_min_total": 574.4212491850058,
+        "duration_min_summary": {
+          "count": 15,
+          "mean": 38.29474994566705,
+          "median": 16.3696694612503,
+          "min": 3.120192170143127,
+          "max": 179.0331299424171,
+          "stddev": 51.47169703090978,
+          "p10": 4.836218369404475,
+          "p25": 8.658943539857864,
+          "p75": 41.78186956445376,
+          "p90": 104.4716715164979
+        },
+        "first_date": "2021-11-21",
+        "last_date": "2026-09-29"
+      },
+      "Running": {
+        "count": 31,
+        "duration_min_total": 749.6864499966304,
+        "duration_min_summary": {
+          "count": 31,
+          "mean": 24.183433870859044,
+          "median": 19.78914999961853,
+          "min": 0.2499499996503194,
+          "max": 52.70619999965032,
+          "stddev": 13.980485632577885,
+          "p10": 7.574516669909159,
+          "p25": 16.28265833457311,
+          "p75": 34.800183331966394,
+          "p90": 43.91636666854222
+        },
+        "first_date": "2025-09-18",
+        "last_date": "2026-09-29"
+      },
+      "Traditional Strength Training": {
+        "count": 16,
+        "duration_min_total": 741.5308025697867,
+        "duration_min_summary": {
+          "count": 16,
+          "mean": 46.34567516061167,
+          "median": 48.77424757480621,
+          "min": 23.93349300026894,
+          "max": 71.08952334920565,
+          "stddev": 12.306552251033404,
+          "p10": 29.597906450430553,
+          "p25": 37.599286091824375,
+          "p75": 53.112407733996704,
+          "p90": 56.22676783402761
+        },
+        "first_date": "2026-07-31",
+        "last_date": "2026-09-29"
+      },
+      "Walking": {
+        "count": 53,
+        "duration_min_total": 1646.5360225518543,
+        "duration_min_summary": {
+          "count": 53,
+          "mean": 31.066717406638762,
+          "median": 24.33969484170278,
+          "min": 10.18263104955355,
+          "max": 102.6095973014831,
+          "stddev": 18.371983837536206,
+          "p10": 14.88429789106051,
+          "p25": 18.85772747397423,
+          "p75": 37.7005296309789,
+          "p90": 53.779232418934505
+        },
+        "first_date": "2021-12-25",
+        "last_date": "2026-06-18"
+      }
+    },
+    "daily": {
+      "2021-11-21": {
+        "workout_count": 1,
+        "duration_min_total": 6.585623029867808,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2021-12-25": {
+        "workout_count": 1,
+        "duration_min_total": 38.23939424753189,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2021-12-26": {
+        "workout_count": 1,
+        "duration_min_total": 16.8153637667497,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2021-12-29": {
+        "workout_count": 1,
+        "duration_min_total": 35.1012361685435,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2021-12-30": {
+        "workout_count": 1,
+        "duration_min_total": 20.93334011038144,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2021-12-31": {
+        "workout_count": 2,
+        "duration_min_total": 117.90595863660177,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-01-08": {
+        "workout_count": 2,
+        "duration_min_total": 33.2472304602464,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-01-09": {
+        "workout_count": 1,
+        "duration_min_total": 54.93466728727023,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-01-10": {
+        "workout_count": 1,
+        "duration_min_total": 17.34810050129891,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-01-17": {
+        "workout_count": 1,
+        "duration_min_total": 34.30005387862523,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-01-18": {
+        "workout_count": 1,
+        "duration_min_total": 70.89207236568133,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-01-21": {
+        "workout_count": 1,
+        "duration_min_total": 53.64597493608792,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-01-22": {
+        "workout_count": 1,
+        "duration_min_total": 102.6095973014831,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-01-23": {
+        "workout_count": 2,
+        "duration_min_total": 41.96771709322929,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-01-25": {
+        "workout_count": 1,
+        "duration_min_total": 10.18263104955355,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-01-29": {
+        "workout_count": 2,
+        "duration_min_total": 43.79473819732666,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-01-30": {
+        "workout_count": 2,
+        "duration_min_total": 68.91138713757198,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-01-31": {
+        "workout_count": 1,
+        "duration_min_total": 17.70950082143148,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-02-02": {
+        "workout_count": 3,
+        "duration_min_total": 54.64445636669795,
+        "activity_counts": {
+          "Walking": 3
+        }
+      },
+      "2022-02-03": {
+        "workout_count": 2,
+        "duration_min_total": 69.03786476254463,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-02-04": {
+        "workout_count": 2,
+        "duration_min_total": 65.41438509027165,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-02-08": {
+        "workout_count": 1,
+        "duration_min_total": 22.26130020221074,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-02-10": {
+        "workout_count": 1,
+        "duration_min_total": 17.62064267396927,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-02-12": {
+        "workout_count": 1,
+        "duration_min_total": 36.47410584688187,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-02-20": {
+        "workout_count": 1,
+        "duration_min_total": 53.81254678964615,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-02-21": {
+        "workout_count": 2,
+        "duration_min_total": 37.85427072445552,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-02-23": {
+        "workout_count": 2,
+        "duration_min_total": 45.33478306333224,
+        "activity_counts": {
+          "Walking": 2
+        }
+      },
+      "2022-04-07": {
+        "workout_count": 1,
+        "duration_min_total": 23.91716952125232,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-05-01": {
+        "workout_count": 1,
+        "duration_min_total": 37.14330562750499,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-05-04": {
+        "workout_count": 1,
+        "duration_min_total": 44.7344663421313,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-05-11": {
+        "workout_count": 1,
+        "duration_min_total": 28.40336645245552,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-05-16": {
+        "workout_count": 1,
+        "duration_min_total": 44.65985184907913,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-05-22": {
+        "workout_count": 1,
+        "duration_min_total": 10.68007004261017,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2022-07-11": {
+        "workout_count": 1,
+        "duration_min_total": 9.305743801593781,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2022-07-16": {
+        "workout_count": 1,
+        "duration_min_total": 23.3836963335673,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-08-23": {
+        "workout_count": 1,
+        "duration_min_total": 68.27959136565526,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-09-05": {
+        "workout_count": 1,
+        "duration_min_total": 24.07272149920464,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-09-19": {
+        "workout_count": 1,
+        "duration_min_total": 25.33252418637276,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-10-05": {
+        "workout_count": 1,
+        "duration_min_total": 131.8782605469227,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2022-10-06": {
+        "workout_count": 1,
+        "duration_min_total": 3.120192170143127,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2022-10-09": {
+        "workout_count": 1,
+        "duration_min_total": 13.50375990867615,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-10-11": {
+        "workout_count": 1,
+        "duration_min_total": 13.1478241900603,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2022-10-23": {
+        "workout_count": 1,
+        "duration_min_total": 8.334854425986608,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2022-11-23": {
+        "workout_count": 1,
+        "duration_min_total": 18.10509754618009,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2023-04-10": {
+        "workout_count": 1,
+        "duration_min_total": 26.48538392186165,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2023-04-13": {
+        "workout_count": 1,
+        "duration_min_total": 31.31282165845235,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2023-05-03": {
+        "workout_count": 1,
+        "duration_min_total": 63.3617879708608,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2023-06-23": {
+        "workout_count": 1,
+        "duration_min_total": 16.60963484446208,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2025-09-01": {
+        "workout_count": 1,
+        "duration_min_total": 37.7005296309789,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2025-09-18": {
+        "workout_count": 1,
+        "duration_min_total": 43.33736666838328,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-02-20": {
+        "workout_count": 1,
+        "duration_min_total": 34.46214999755224,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-03-07": {
+        "workout_count": 1,
+        "duration_min_total": 15.57020000219345,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-03-11": {
+        "workout_count": 1,
+        "duration_min_total": 37.33648333152135,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-03-12": {
+        "workout_count": 1,
+        "duration_min_total": 47.5850666642189,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-03-13": {
+        "workout_count": 1,
+        "duration_min_total": 179.0331299424171,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2026-03-15": {
+        "workout_count": 2,
+        "duration_min_total": 37.0981833299001,
+        "activity_counts": {
+          "Running": 2
+        }
+      },
+      "2026-03-16": {
+        "workout_count": 1,
+        "duration_min_total": 8.98303265372912,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2026-03-17": {
+        "workout_count": 2,
+        "duration_min_total": 24.452749999364222,
+        "activity_counts": {
+          "Running": 2
+        }
+      },
+      "2026-03-18": {
+        "workout_count": 1,
+        "duration_min_total": 46.86136666536331,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-03-19": {
+        "workout_count": 2,
+        "duration_min_total": 21.92864999771118,
+        "activity_counts": {
+          "Running": 2
+        }
+      },
+      "2026-03-20": {
+        "workout_count": 1,
+        "duration_min_total": 19.78914999961853,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-03-22": {
+        "workout_count": 2,
+        "duration_min_total": 57.40446351369222,
+        "activity_counts": {
+          "Cycling": 1,
+          "Running": 1
+        }
+      },
+      "2026-03-24": {
+        "workout_count": 2,
+        "duration_min_total": 38.30876666704814,
+        "activity_counts": {
+          "Running": 2
+        }
+      },
+      "2026-03-25": {
+        "workout_count": 2,
+        "duration_min_total": 36.709983332951865,
+        "activity_counts": {
+          "Running": 2
+        }
+      },
+      "2026-03-27": {
+        "workout_count": 1,
+        "duration_min_total": 17.90586666663488,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-03-31": {
+        "workout_count": 1,
+        "duration_min_total": 35.13821666638056,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-04-01": {
+        "workout_count": 1,
+        "duration_min_total": 17.76191666523615,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-04-05": {
+        "workout_count": 1,
+        "duration_min_total": 7.574516669909159,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-04-14": {
+        "workout_count": 1,
+        "duration_min_total": 18.43119999965032,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-04-17": {
+        "workout_count": 2,
+        "duration_min_total": 34.15548333326975,
+        "activity_counts": {
+          "Running": 2
+        }
+      },
+      "2026-04-22": {
+        "workout_count": 1,
+        "duration_min_total": 52.70619999965032,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-04-28": {
+        "workout_count": 1,
+        "duration_min_total": 11.9940000017484,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-05-03": {
+        "workout_count": 1,
+        "duration_min_total": 14.67873333692551,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-05-06": {
+        "workout_count": 1,
+        "duration_min_total": 43.91636666854222,
+        "activity_counts": {
+          "Running": 1
+        }
+      },
+      "2026-06-17": {
+        "workout_count": 1,
+        "duration_min_total": 52.25091747045517,
+        "activity_counts": {
+          "Cycling": 1
+        }
+      },
+      "2026-06-18": {
+        "workout_count": 1,
+        "duration_min_total": 20.06377985278765,
+        "activity_counts": {
+          "Walking": 1
+        }
+      },
+      "2026-07-31": {
+        "workout_count": 1,
+        "duration_min_total": 26.31666666666667,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-08-03": {
+        "workout_count": 1,
+        "duration_min_total": 32.87914623419444,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-08-27": {
+        "workout_count": 1,
+        "duration_min_total": 47.4,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-08-29": {
+        "workout_count": 1,
+        "duration_min_total": 34.60766576727232,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-08-31": {
+        "workout_count": 1,
+        "duration_min_total": 38.59649286667506,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-03": {
+        "workout_count": 1,
+        "duration_min_total": 52.75543253421783,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-05": {
+        "workout_count": 1,
+        "duration_min_total": 54.18333333333333,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-08": {
+        "workout_count": 1,
+        "duration_min_total": 51.54438876708348,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-10": {
+        "workout_count": 1,
+        "duration_min_total": 54.52355468471845,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-11": {
+        "workout_count": 2,
+        "duration_min_total": 63.325507911046344,
+        "activity_counts": {
+          "Cycling": 1,
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-21": {
+        "workout_count": 1,
+        "duration_min_total": 57.92998098333677,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-23": {
+        "workout_count": 1,
+        "duration_min_total": 46.83814176718394,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-24": {
+        "workout_count": 1,
+        "duration_min_total": 50.14849514961243,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-27": {
+        "workout_count": 1,
+        "duration_min_total": 51.82864901622136,
+        "activity_counts": {
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-28": {
+        "workout_count": 3,
+        "duration_min_total": 72.3672602335612,
+        "activity_counts": {
+          "Cycling": 1,
+          "Running": 1,
+          "Traditional Strength Training": 1
+        }
+      },
+      "2026-09-29": {
+        "workout_count": 3,
+        "duration_min_total": 110.44027194579442,
+        "activity_counts": {
+          "Cycling": 1,
+          "Running": 1,
+          "Traditional Strength Training": 1
+        }
+      }
+    }
+  },
+  "baseline": {
+    "heart_rate": {
+      "name": "Heart Rate",
+      "unit": "count/min",
+      "aggregation": "median",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 787,
+      "mean": 93.70838430749683,
+      "median": 93.0,
+      "min": 53.0,
+      "max": 170.0,
+      "stddev": 14.954963109379412,
+      "p10": 76.0,
+      "p25": 85.0,
+      "p75": 101.0,
+      "p90": 109.0
+    },
+    "oxygen_saturation": {
+      "name": "Oxygen Saturation",
+      "unit": "%",
+      "aggregation": "median",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 482,
+      "mean": 97.94294605809128,
+      "median": 98.0,
+      "min": 91.0,
+      "max": 100.0,
+      "stddev": 1.6645259397656824,
+      "p10": 96.0,
+      "p25": 97.0,
+      "p75": 99.0,
+      "p90": 100.0
+    },
+    "respiratory_rate": {
+      "name": "Respiratory Rate",
+      "unit": "count/min",
+      "aggregation": "median",
+      "period": {
+        "start": "2021-11-07",
+        "end": "2026-06-28"
+      },
+      "count": 106,
+      "mean": 22.40801886792453,
+      "median": 23.0,
+      "min": 7.5,
+      "max": 35.5,
+      "stddev": 4.729759566991262,
+      "p10": 17.125,
+      "p25": 20.5,
+      "p75": 25.0,
+      "p90": 27.5
+    },
+    "steps": {
+      "name": "Steps",
+      "unit": "count",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 786,
+      "mean": 5611.141221374046,
+      "median": 5179.5,
+      "min": 5.0,
+      "max": 21053.0,
+      "stddev": 3726.5715979031766,
+      "p10": 1166.5,
+      "p25": 2931.75,
+      "p75": 7498.5,
+      "p90": 10487.0
+    },
+    "walking_running_distance": {
+      "name": "Walking/Running Distance",
+      "unit": "km",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 787,
+      "mean": 4.384937682485324,
+      "median": 4.028674484,
+      "min": 0.00378943,
+      "max": 16.31083136,
+      "stddev": 2.9194641294958465,
+      "p10": 0.8989867839999999,
+      "p25": 2.234954565,
+      "p75": 5.911621794,
+      "p90": 8.33594969
+    },
+    "basal_energy": {
+      "name": "Basal Energy",
+      "unit": "kcal",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 1136,
+      "mean": 1599.8033485915494,
+      "median": 1813.034,
+      "min": 0.509,
+      "max": 2197.669,
+      "stddev": 517.7267052339384,
+      "p10": 731.383,
+      "p25": 1394.907,
+      "p75": 1946.7055,
+      "p90": 2030.7375000000002
+    },
+    "active_energy": {
+      "name": "Active Energy",
+      "unit": "kcal",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 922,
+      "mean": 330.51883731019524,
+      "median": 313.90250000000003,
+      "min": 0.03,
+      "max": 1252.124,
+      "stddev": 252.60347934779938,
+      "p10": 2.697199999999999,
+      "p25": 115.077,
+      "p75": 493.61524999999995,
+      "p90": 662.545
+    },
+    "flights_climbed": {
+      "name": "Flights Climbed",
+      "unit": "count",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-08",
+        "end": "2026-09-30"
+      },
+      "count": 674,
+      "mean": 9.531157270029674,
+      "median": 8.0,
+      "min": 1.0,
+      "max": 83.0,
+      "stddev": 7.397024189551924,
+      "p10": 2.0,
+      "p25": 4.0,
+      "p75": 13.0,
+      "p90": 20.0
+    },
+    "exercise_time": {
+      "name": "Exercise Time",
+      "unit": "min",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 816,
+      "mean": 26.118872549019606,
+      "median": 23.0,
+      "min": 1.0,
+      "max": 138.0,
+      "stddev": 20.55748992110002,
+      "p10": 4.0,
+      "p25": 11.0,
+      "p75": 37.0,
+      "p90": 52.0
+    },
+    "cycling_distance": {
+      "name": "Cycling Distance",
+      "unit": "km",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-21",
+        "end": "2026-09-29"
+      },
+      "count": 119,
+      "mean": 2.902329412430128,
+      "median": 1.9629918,
+      "min": 0.0199988,
+      "max": 27.8630704123,
+      "stddev": 3.2154189504511375,
+      "p10": 0.7841072594,
+      "p25": 1.0736272475000002,
+      "p75": 3.7465737045,
+      "p90": 5.729766118395361
+    },
+    "resting_heart_rate": {
+      "name": "Resting Heart Rate",
+      "unit": "count/min",
+      "aggregation": "latest",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 629,
+      "mean": 68.0047694753577,
+      "median": 67.0,
+      "min": 46.0,
+      "max": 104.0,
+      "stddev": 7.733106273024753,
+      "p10": 58.0,
+      "p25": 63.0,
+      "p75": 72.0,
+      "p90": 78.0
+    },
+    "vo2_max": {
+      "name": "VO2 Max",
+      "unit": "mL/min/kg",
+      "aggregation": "latest",
+      "period": {
+        "start": "2022-01-02",
+        "end": "2026-09-29"
+      },
+      "count": 101,
+      "mean": 41.457029702970296,
+      "median": 41.37,
+      "min": 36.25,
+      "max": 47.89,
+      "stddev": 2.3598951436682336,
+      "p10": 38.51,
+      "p25": 39.57,
+      "p75": 42.95,
+      "p90": 45.13
+    },
+    "walking_heart_rate": {
+      "name": "Walking Heart Rate",
+      "unit": "count/min",
+      "aggregation": "median",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 652,
+      "mean": 101.34509202453988,
+      "median": 101.0,
+      "min": 72.0,
+      "max": 133.5,
+      "stddev": 10.087737555718556,
+      "p10": 89.0,
+      "p25": 95.0,
+      "p75": 107.125,
+      "p90": 113.94999999999999
+    },
+    "environmental_audio_exposure": {
+      "name": "Environmental Audio Exposure",
+      "unit": "dBASPL",
+      "aggregation": "median",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2023-09-12"
+      },
+      "count": 216,
+      "mean": 67.76135347222223,
+      "median": 68.0938,
+      "min": 38.8155,
+      "max": 83.09495,
+      "stddev": 6.185206407226804,
+      "p10": 62.44905,
+      "p25": 65.61590000000001,
+      "p75": 70.88145,
+      "p90": 74.244275
+    },
+    "headphone_audio_exposure": {
+      "name": "Headphone Audio Exposure",
+      "unit": "dBASPL",
+      "aggregation": "median",
+      "period": {
+        "start": "2021-11-06",
+        "end": "2026-09-28"
+      },
+      "count": 23,
+      "mean": 41.898010195652176,
+      "median": 55.60595,
+      "min": 0.0,
+      "max": 80.45945,
+      "stddev": 28.887026389262964,
+      "p10": 0.0,
+      "p25": 2.26944225,
+      "p75": 58.9885,
+      "p90": 71.07469999999999
+    },
+    "stand_time": {
+      "name": "Stand Time",
+      "unit": "min",
+      "aggregation": "sum",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 774,
+      "mean": 84.19250645994832,
+      "median": 77.5,
+      "min": 1.0,
+      "max": 341.0,
+      "stddev": 55.68222438040844,
+      "p10": 21.0,
+      "p25": 42.0,
+      "p75": 110.0,
+      "p90": 161.0
+    },
+    "running_stride_length": {
+      "name": "Running Stride Length",
+      "unit": "m",
+      "aggregation": "median",
+      "period": {
+        "start": "2025-09-10",
+        "end": "2026-09-29"
+      },
+      "count": 24,
+      "mean": 0.940625,
+      "median": 0.945,
+      "min": 0.78,
+      "max": 1.1,
+      "stddev": 0.08140495257874565,
+      "p10": 0.839,
+      "p25": 0.8875,
+      "p75": 0.99125,
+      "p90": 1.02
+    },
+    "running_vertical_oscillation": {
+      "name": "Running Vertical Oscillation",
+      "unit": "cm",
+      "aggregation": "median",
+      "period": {
+        "start": "2025-09-10",
+        "end": "2026-09-29"
+      },
+      "count": 24,
+      "mean": 10.116666666666667,
+      "median": 10.0,
+      "min": 9.0,
+      "max": 11.1,
+      "stddev": 0.6140858647415379,
+      "p10": 9.5,
+      "p25": 9.7,
+      "p75": 10.649999999999999,
+      "p90": 10.97
+    },
+    "running_ground_contact_time": {
+      "name": "Running Ground Contact Time",
+      "unit": "ms",
+      "aggregation": "median",
+      "period": {
+        "start": "2025-09-10",
+        "end": "2026-09-29"
+      },
+      "count": 24,
+      "mean": 284.0416666666667,
+      "median": 278.5,
+      "min": 266.0,
+      "max": 326.0,
+      "stddev": 14.375338685361141,
+      "p10": 271.3,
+      "p25": 274.0,
+      "p75": 292.0,
+      "p90": 301.4
+    },
+    "heart_rate_recovery": {
+      "name": "Heart Rate Recovery (1 min)",
+      "unit": "count/min",
+      "aggregation": "latest",
+      "period": {
+        "start": "2026-03-12",
+        "end": "2026-09-29"
+      },
+      "count": 16,
+      "mean": 31.454975,
+      "median": 30.872700000000002,
+      "min": 27.4674,
+      "max": 34.978,
+      "stddev": 2.3386020851497302,
+      "p10": 28.677599999999998,
+      "p25": 30.095575000000004,
+      "p75": 33.248625,
+      "p90": 34.490899999999996
+    },
+    "running_power": {
+      "name": "Running Power",
+      "unit": "W",
+      "aggregation": "median",
+      "period": {
+        "start": "2025-09-10",
+        "end": "2026-09-29"
+      },
+      "count": 24,
+      "mean": 205.58333333333334,
+      "median": 212.5,
+      "min": 83.0,
+      "max": 257.0,
+      "stddev": 37.55102808372798,
+      "p10": 182.2,
+      "p25": 199.0,
+      "p75": 221.5,
+      "p90": 242.2
+    },
+    "running_speed": {
+      "name": "Running Speed",
+      "unit": "km/hr",
+      "aggregation": "median",
+      "period": {
+        "start": "2025-09-10",
+        "end": "2026-09-29"
+      },
+      "count": 24,
+      "mean": 8.627463958333333,
+      "median": 9.00805,
+      "min": 4.307425,
+      "max": 10.67225,
+      "stddev": 1.4858288345705433,
+      "p10": 7.472815,
+      "p25": 8.277628750000002,
+      "p75": 9.27059875,
+      "p90": 10.135487999999999
+    },
+    "time_in_daylight": {
+      "name": "Time in Daylight",
+      "unit": "min",
+      "aggregation": "sum",
+      "period": {
+        "start": "2024-07-10",
+        "end": "2026-09-30"
+      },
+      "count": 240,
+      "mean": 52.795833333333334,
+      "median": 44.0,
+      "min": 1.0,
+      "max": 216.0,
+      "stddev": 39.19808059478426,
+      "p10": 10.0,
+      "p25": 21.0,
+      "p75": 80.0,
+      "p90": 103.19999999999999
+    },
+    "hrv": {
+      "name": "Heart Rate Variability (SDNN)",
+      "unit": "ms",
+      "aggregation": "median",
+      "period": {
+        "start": "2021-11-05",
+        "end": "2026-09-30"
+      },
+      "count": 699,
+      "mean": 46.7652104434907,
+      "median": 46.0309,
+      "min": 10.9223,
+      "max": 109.07900000000001,
+      "stddev": 15.483240603820883,
+      "p10": 28.22578,
+      "p25": 36.6366,
+      "p75": 55.30815,
+      "p90": 65.50680000000003
+    }
+  },
+  "trends": {
+    "heart_rate": {
+      "direction": "increasing",
+      "monthly_slope": 0.12578403980436187,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 158,
+        "mean": 98.19303797468355,
+        "median": 94.25,
+        "min": 58.0,
+        "max": 170.0,
+        "stddev": 20.140250654954833,
+        "p10": 78.85,
+        "p25": 86.125,
+        "p75": 103.875,
+        "p90": 121.60000000000002
+      }
+    },
+    "oxygen_saturation": {
+      "direction": "increasing",
+      "monthly_slope": 0.0002217384292855991,
+      "monthly_points": 53,
+      "recent_365_days": {
+        "count": 89,
+        "mean": 97.97752808988764,
+        "median": 98.0,
+        "min": 93.5,
+        "max": 100.0,
+        "stddev": 1.4140329822073365,
+        "p10": 96.0,
+        "p25": 97.0,
+        "p75": 99.0,
+        "p90": 99.6
+      }
+    },
+    "respiratory_rate": {
+      "direction": "increasing",
+      "monthly_slope": 0.06015406162464986,
+      "monthly_points": 35,
+      "recent_365_days": {
+        "count": 17,
+        "mean": 22.36764705882353,
+        "median": 24.0,
+        "min": 9.0,
+        "max": 27.0,
+        "stddev": 4.640276836315594,
+        "p10": 17.05,
+        "p25": 22.5,
+        "p75": 24.5,
+        "p90": 26.4
+      }
+    },
+    "steps": {
+      "direction": "increasing",
+      "monthly_slope": 26.777353963517797,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 150,
+        "mean": 6839.346666666666,
+        "median": 6541.0,
+        "min": 18.0,
+        "max": 18195.0,
+        "stddev": 4076.7312886454793,
+        "p10": 1326.8999999999999,
+        "p25": 3989.0,
+        "p75": 9504.5,
+        "p90": 12589.999999999998
+      }
+    },
+    "walking_running_distance": {
+      "direction": "increasing",
+      "monthly_slope": 0.017320962398837243,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 150,
+        "mean": 5.287394029342667,
+        "median": 4.865961635,
+        "min": 0.015078379999999999,
+        "max": 13.296682652,
+        "stddev": 3.188418920099298,
+        "p10": 0.985657678,
+        "p25": 3.06333372,
+        "p75": 7.3667966485,
+        "p90": 9.85500448646
+      }
+    },
+    "basal_energy": {
+      "direction": "decreasing",
+      "monthly_slope": -4.898404549509366,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 209,
+        "mean": 1564.252081339713,
+        "median": 1827.6090000000002,
+        "min": 39.884,
+        "max": 2197.669,
+        "stddev": 565.7247329443871,
+        "p10": 645.1338000000001,
+        "p25": 1272.892,
+        "p75": 1982.8110000000001,
+        "p90": 2079.3642
+      }
+    },
+    "active_energy": {
+      "direction": "increasing",
+      "monthly_slope": 0.6208864468301084,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 180,
+        "mean": 405.25098333333335,
+        "median": 393.4065,
+        "min": 0.118,
+        "max": 1204.74,
+        "stddev": 280.70162603894966,
+        "p10": 13.290199999999993,
+        "p25": 181.57975000000002,
+        "p75": 583.61225,
+        "p90": 822.5933
+      }
+    },
+    "flights_climbed": {
+      "direction": "increasing",
+      "monthly_slope": 0.027968628467721027,
+      "monthly_points": 57,
+      "recent_365_days": {
+        "count": 134,
+        "mean": 8.253731343283581,
+        "median": 7.0,
+        "min": 1.0,
+        "max": 31.0,
+        "stddev": 6.0569807699531,
+        "p10": 2.0,
+        "p25": 3.0,
+        "p75": 13.0,
+        "p90": 16.0
+      }
+    },
+    "exercise_time": {
+      "direction": "increasing",
+      "monthly_slope": 0.16009412777999937,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 171,
+        "mean": 30.350877192982455,
+        "median": 27.0,
+        "min": 1.0,
+        "max": 138.0,
+        "stddev": 24.389600890111904,
+        "p10": 2.0,
+        "p25": 9.0,
+        "p75": 43.5,
+        "p90": 64.0
+      }
+    },
+    "cycling_distance": {
+      "direction": "increasing",
+      "monthly_slope": 0.06613244251289949,
+      "monthly_points": 30,
+      "recent_365_days": {
+        "count": 59,
+        "mean": 3.230160337817034,
+        "median": 2.862259336002451,
+        "min": 0.40681876100000003,
+        "max": 9.261203762093528,
+        "stddev": 2.236070999815589,
+        "p10": 0.9454117200000001,
+        "p25": 1.5431533175553636,
+        "p75": 4.138354862751701,
+        "p90": 6.376214130400001
+      }
+    },
+    "resting_heart_rate": {
+      "direction": "increasing",
+      "monthly_slope": 0.02113041223749028,
+      "monthly_points": 57,
+      "recent_365_days": {
+        "count": 118,
+        "mean": 66.61016949152543,
+        "median": 67.0,
+        "min": 52.0,
+        "max": 89.0,
+        "stddev": 6.882448752132336,
+        "p10": 57.0,
+        "p25": 63.0,
+        "p75": 71.0,
+        "p90": 74.0
+      }
+    },
+    "vo2_max": {
+      "direction": "decreasing",
+      "monthly_slope": -0.05430437580437581,
+      "monthly_points": 36,
+      "recent_365_days": {
+        "count": 34,
+        "mean": 41.11735294117647,
+        "median": 40.725,
+        "min": 38.07,
+        "max": 45.13,
+        "stddev": 1.8431927320319303,
+        "p10": 39.012,
+        "p25": 40.0325,
+        "p75": 42.01,
+        "p90": 44.143
+      }
+    },
+    "walking_heart_rate": {
+      "direction": "increasing",
+      "monthly_slope": 0.005483096988526255,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 112,
+        "mean": 98.17410714285714,
+        "median": 97.75,
+        "min": 74.0,
+        "max": 120.0,
+        "stddev": 8.309798249258037,
+        "p10": 88.55,
+        "p25": 93.0,
+        "p75": 103.25,
+        "p90": 108.9
+      }
+    },
+    "environmental_audio_exposure": {
+      "direction": "increasing",
+      "monthly_slope": 0.3476771978021975,
+      "monthly_points": 13,
+      "recent_365_days": {
+        "count": 21,
+        "mean": 69.99584285714286,
+        "median": 69.1134,
+        "min": 56.5809,
+        "max": 83.09495,
+        "stddev": 5.90452029362432,
+        "p10": 63.285,
+        "p25": 66.9858,
+        "p75": 72.7398,
+        "p90": 73.982
+      }
+    },
+    "headphone_audio_exposure": {
+      "direction": "decreasing",
+      "monthly_slope": -0.33653471838235294,
+      "monthly_points": 16,
+      "recent_365_days": {
+        "count": 4,
+        "mean": 56.482875,
+        "median": 56.6574,
+        "min": 54.1936,
+        "max": 58.4231,
+        "stddev": 1.762674958455659,
+        "p10": 54.82563999999999,
+        "p25": 55.773700000000005,
+        "p75": 57.366575000000005,
+        "p90": 58.00049
+      }
+    },
+    "stand_time": {
+      "direction": "decreasing",
+      "monthly_slope": -0.014396013411670626,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 147,
+        "mean": 95.98639455782313,
+        "median": 85.0,
+        "min": 3.0,
+        "max": 289.0,
+        "stddev": 59.519996224885475,
+        "p10": 28.200000000000003,
+        "p25": 51.5,
+        "p75": 125.5,
+        "p90": 179.8
+      }
+    },
+    "running_stride_length": {
+      "direction": "decreasing",
+      "monthly_slope": -0.007083333333333329,
+      "monthly_points": 8,
+      "recent_365_days": {
+        "count": 21,
+        "mean": 0.9311904761904762,
+        "median": 0.94,
+        "min": 0.78,
+        "max": 1.1,
+        "stddev": 0.08276328838779852,
+        "p10": 0.83,
+        "p25": 0.88,
+        "p75": 0.98,
+        "p90": 1.02
+      }
+    },
+    "running_vertical_oscillation": {
+      "direction": "decreasing",
+      "monthly_slope": -0.23749999999999996,
+      "monthly_points": 8,
+      "recent_365_days": {
+        "count": 21,
+        "mean": 10.014285714285714,
+        "median": 9.9,
+        "min": 9.0,
+        "max": 11.1,
+        "stddev": 0.5841966400842394,
+        "p10": 9.5,
+        "p25": 9.7,
+        "p75": 10.3,
+        "p90": 10.9
+      }
+    },
+    "running_ground_contact_time": {
+      "direction": "increasing",
+      "monthly_slope": 3.4226190476190474,
+      "monthly_points": 8,
+      "recent_365_days": {
+        "count": 21,
+        "mean": 285.42857142857144,
+        "median": 281.0,
+        "min": 266.0,
+        "max": 326.0,
+        "stddev": 14.861263164924537,
+        "p10": 271.0,
+        "p25": 276.0,
+        "p75": 295.0,
+        "p90": 302.0
+      }
+    },
+    "heart_rate_recovery": {
+      "direction": "decreasing",
+      "monthly_slope": -0.343095000000001,
+      "monthly_points": 4,
+      "recent_365_days": {
+        "count": 16,
+        "mean": 31.454975,
+        "median": 30.872700000000002,
+        "min": 27.4674,
+        "max": 34.978,
+        "stddev": 2.3386020851497302,
+        "p10": 28.677599999999998,
+        "p25": 30.095575000000004,
+        "p75": 33.248625,
+        "p90": 34.490899999999996
+      }
+    },
+    "running_power": {
+      "direction": "decreasing",
+      "monthly_slope": -1.0833333333333333,
+      "monthly_points": 8,
+      "recent_365_days": {
+        "count": 21,
+        "mean": 211.28571428571428,
+        "median": 216.0,
+        "min": 123.0,
+        "max": 257.0,
+        "stddev": 28.910452879785293,
+        "p10": 192.0,
+        "p25": 201.0,
+        "p75": 223.0,
+        "p90": 250.0
+      }
+    },
+    "running_speed": {
+      "direction": "decreasing",
+      "monthly_slope": -0.1420667857142856,
+      "monthly_points": 8,
+      "recent_365_days": {
+        "count": 21,
+        "mean": 8.792775714285714,
+        "median": 8.96768,
+        "min": 4.883655,
+        "max": 10.67225,
+        "stddev": 1.2486030859026875,
+        "p10": 7.87542,
+        "p25": 8.30272,
+        "p75": 9.28825,
+        "p90": 10.4526
+      }
+    },
+    "time_in_daylight": {
+      "direction": "decreasing",
+      "monthly_slope": -0.5158730158730158,
+      "monthly_points": 27,
+      "recent_365_days": {
+        "count": 111,
+        "mean": 42.810810810810814,
+        "median": 33.0,
+        "min": 1.0,
+        "max": 198.0,
+        "stddev": 33.61669323241154,
+        "p10": 10.0,
+        "p25": 19.0,
+        "p75": 61.5,
+        "p90": 84.0
+      }
+    },
+    "hrv": {
+      "direction": "decreasing",
+      "monthly_slope": -0.023949822356885808,
+      "monthly_points": 58,
+      "recent_365_days": {
+        "count": 138,
+        "mean": 49.37613949275362,
+        "median": 47.456575,
+        "min": 16.6441,
+        "max": 109.07900000000001,
+        "stddev": 17.17584275874352,
+        "p10": 30.79453,
+        "p25": 37.198875,
+        "p75": 58.517787500000004,
+        "p90": 71.11306
+      }
+    }
+  }
+}
