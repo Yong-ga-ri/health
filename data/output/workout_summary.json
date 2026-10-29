@@ -1,77 +1,77 @@
 {
-  "total_workouts": 146,
+  "total_workouts": 173,
   "by_activity": {
     "Cycling": {
-      "count": 24,
-      "duration_min_total": 859.2827673633893,
+      "count": 30,
+      "duration_min_total": 945.3703643739224,
       "duration_min_summary": {
-        "count": 24,
-        "mean": 35.80344864014122,
-        "median": 18.006850119431817,
+        "count": 30,
+        "mean": 31.512345479130744,
+        "median": 16.648053049047785,
         "min": 3.120192170143127,
         "max": 179.0331299424171,
-        "stddev": 42.520074024634845,
-        "p10": 7.110392448703447,
-        "p25": 10.336488482356074,
-        "p75": 48.03916944265366,
-        "p90": 71.96229680458704
+        "stddev": 38.886883334635634,
+        "p10": 8.159931286374729,
+        "p25": 11.090116894245151,
+        "p75": 30.097745552162326,
+        "p90": 64.59043208996457
       },
       "first_date": "2021-11-21",
-      "last_date": "2026-10-13"
+      "last_date": "2026-10-28"
     },
     "Running": {
-      "count": 40,
-      "duration_min_total": 1146.289200003942,
+      "count": 49,
+      "duration_min_total": 1487.295216667652,
       "duration_min_summary": {
-        "count": 40,
-        "mean": 28.657230000098547,
-        "median": 24.195849998792013,
+        "count": 49,
+        "mean": 30.35296360546229,
+        "median": 26.53678333361944,
         "min": 0.2499499996503194,
         "max": 80.11929999987284,
-        "stddev": 17.118851476786737,
-        "p10": 11.552051668564477,
-        "p25": 17.576374998688696,
-        "p75": 37.55083749890327,
-        "p90": 48.09717999776205
+        "stddev": 17.1896671226695,
+        "p10": 14.141786669890088,
+        "p25": 18.43119999965032,
+        "p75": 38.19390000104904,
+        "p90": 48.609293331305196
       },
       "first_date": "2025-09-18",
-      "last_date": "2026-10-13"
+      "last_date": "2026-10-28"
     },
     "Traditional Strength Training": {
-      "count": 24,
-      "duration_min_total": 1175.457861139377,
+      "count": 31,
+      "duration_min_total": 1478.25346194307,
       "duration_min_summary": {
-        "count": 24,
-        "mean": 48.977410880807376,
-        "median": 51.0202095836401,
+        "count": 31,
+        "mean": 47.68559554655065,
+        "median": 50.14849514961243,
         "min": 23.93349300026894,
         "max": 71.08952334920565,
-        "stddev": 11.28865586165038,
-        "p10": 33.397702094117804,
-        "p25": 45.80780651718378,
-        "p75": 55.08496471395095,
-        "p90": 60.33103411316872
+        "stddev": 11.81046787299951,
+        "p10": 32.87914623419444,
+        "p25": 38.932442500193915,
+        "p75": 55.64637474318346,
+        "p90": 59.7656963845094
       },
       "first_date": "2026-07-31",
-      "last_date": "2026-10-15"
+      "last_date": "2026-10-28"
     },
     "Walking": {
-      "count": 58,
-      "duration_min_total": 1766.0601788401605,
+      "count": 63,
+      "duration_min_total": 1881.2610689878463,
       "duration_min_summary": {
-        "count": 58,
-        "mean": 30.44931342827863,
-        "median": 24.638352782527605,
+        "count": 63,
+        "mean": 29.861286809330895,
+        "median": 24.07272149920464,
         "min": 10.18263104955355,
         "max": 102.6095973014831,
-        "stddev": 17.731781955147515,
-        "p10": 14.893459905187289,
-        "p25": 19.04547620813052,
-        "p75": 36.97600568234921,
-        "p90": 53.695946492155386
+        "stddev": 17.20357429570805,
+        "p10": 14.912349481980007,
+        "p25": 19.23322494228681,
+        "p75": 36.053292797009156,
+        "p90": 52.541578747431416
       },
       "first_date": "2021-12-25",
-      "last_date": "2026-10-15"
+      "last_date": "2026-10-28"
     }
   },
   "daily": {
@@ -820,6 +820,91 @@
       "workout_count": 2,
       "duration_min_total": 72.28494046529134,
       "activity_counts": {
+        "Traditional Strength Training": 1,
+        "Walking": 1
+      }
+    },
+    "2026-10-16": {
+      "workout_count": 4,
+      "duration_min_total": 105.335739282767,
+      "activity_counts": {
+        "Cycling": 2,
+        "Running": 1,
+        "Walking": 1
+      }
+    },
+    "2026-10-17": {
+      "workout_count": 2,
+      "duration_min_total": 87.65076031883558,
+      "activity_counts": {
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-10-19": {
+      "workout_count": 2,
+      "duration_min_total": 85.5469130496184,
+      "activity_counts": {
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-10-20": {
+      "workout_count": 4,
+      "duration_min_total": 89.74094248612721,
+      "activity_counts": {
+        "Cycling": 2,
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-10-21": {
+      "workout_count": 2,
+      "duration_min_total": 94.07030330300331,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1
+      }
+    },
+    "2026-10-22": {
+      "workout_count": 3,
+      "duration_min_total": 84.20145201881726,
+      "activity_counts": {
+        "Running": 1,
+        "Traditional Strength Training": 1,
+        "Walking": 1
+      }
+    },
+    "2026-10-23": {
+      "workout_count": 3,
+      "duration_min_total": 80.63949423034985,
+      "activity_counts": {
+        "Running": 1,
+        "Traditional Strength Training": 1,
+        "Walking": 1
+      }
+    },
+    "2026-10-24": {
+      "workout_count": 1,
+      "duration_min_total": 22.23559463024139,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2026-10-26": {
+      "workout_count": 2,
+      "duration_min_total": 84.53846916556358,
+      "activity_counts": {
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-10-28": {
+      "workout_count": 4,
+      "duration_min_total": 111.13043614029885,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1,
         "Traditional Strength Training": 1,
         "Walking": 1
       }
