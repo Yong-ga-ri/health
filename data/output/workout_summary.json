@@ -1,77 +1,77 @@
 {
-  "total_workouts": 173,
+  "total_workouts": 202,
   "by_activity": {
     "Cycling": {
-      "count": 30,
-      "duration_min_total": 945.3703643739224,
+      "count": 38,
+      "duration_min_total": 1058.4197076678277,
       "duration_min_summary": {
-        "count": 30,
-        "mean": 31.512345479130744,
-        "median": 16.648053049047785,
+        "count": 38,
+        "mean": 27.853150201784935,
+        "median": 15.856192489465075,
         "min": 3.120192170143127,
         "max": 179.0331299424171,
-        "stddev": 38.886883334635634,
-        "p10": 8.159931286374729,
-        "p25": 11.090116894245151,
-        "p75": 30.097745552162326,
-        "p90": 64.59043208996457
+        "stddev": 35.28316440949157,
+        "p10": 7.232973262866338,
+        "p25": 10.994302359223369,
+        "p75": 24.51954469482104,
+        "p90": 60.314638432065635
       },
       "first_date": "2021-11-21",
-      "last_date": "2026-10-28"
+      "last_date": "2026-11-12"
     },
     "Running": {
-      "count": 49,
-      "duration_min_total": 1487.295216667652,
+      "count": 59,
+      "duration_min_total": 1892.0443833152453,
       "duration_min_summary": {
-        "count": 49,
-        "mean": 30.35296360546229,
-        "median": 26.53678333361944,
+        "count": 59,
+        "mean": 32.06854886974992,
+        "median": 29.31341666777929,
         "min": 0.2499499996503194,
         "max": 80.11929999987284,
-        "stddev": 17.1896671226695,
-        "p10": 14.141786669890088,
-        "p25": 18.43119999965032,
-        "p75": 38.19390000104904,
-        "p90": 48.609293331305196
+        "stddev": 16.66439614720109,
+        "p10": 15.13582666794459,
+        "p25": 19.75200833280881,
+        "p75": 42.43511666456858,
+        "p90": 50.5254933333397
       },
       "first_date": "2025-09-18",
-      "last_date": "2026-10-28"
+      "last_date": "2026-11-12"
     },
     "Traditional Strength Training": {
-      "count": 31,
-      "duration_min_total": 1478.25346194307,
+      "count": 36,
+      "duration_min_total": 1677.4746951262157,
       "duration_min_summary": {
-        "count": 31,
-        "mean": 47.68559554655065,
-        "median": 50.14849514961243,
+        "count": 36,
+        "mean": 46.59651930906155,
+        "median": 50.00233356654644,
         "min": 23.93349300026894,
         "max": 71.08952334920565,
-        "stddev": 11.81046787299951,
-        "p10": 32.87914623419444,
-        "p25": 38.932442500193915,
-        "p75": 55.64637474318346,
-        "p90": 59.7656963845094
+        "stddev": 11.64700437283732,
+        "p10": 30.603446542223296,
+        "p25": 38.25366642922163,
+        "p75": 54.26838867117961,
+        "p90": 59.55717444221178
       },
       "first_date": "2026-07-31",
-      "last_date": "2026-10-28"
+      "last_date": "2026-11-11"
     },
     "Walking": {
-      "count": 63,
-      "duration_min_total": 1881.2610689878463,
+      "count": 69,
+      "duration_min_total": 2048.1322137137254,
       "duration_min_summary": {
-        "count": 63,
-        "mean": 29.861286809330895,
-        "median": 24.07272149920464,
+        "count": 69,
+        "mean": 29.683075561068485,
+        "median": 24.33969484170278,
         "min": 10.18263104955355,
         "max": 102.6095973014831,
-        "stddev": 17.20357429570805,
-        "p10": 14.912349481980007,
-        "p25": 19.23322494228681,
-        "p75": 36.053292797009156,
-        "p90": 52.541578747431416
+        "stddev": 16.592915106330704,
+        "p10": 14.937460172573724,
+        "p25": 19.60872241059939,
+        "p75": 36.47410584688187,
+        "p90": 49.22839018146199
       },
       "first_date": "2021-12-25",
-      "last_date": "2026-10-28"
+      "last_date": "2026-11-13"
     }
   },
   "daily": {
@@ -906,6 +906,117 @@
         "Cycling": 1,
         "Running": 1,
         "Traditional Strength Training": 1,
+        "Walking": 1
+      }
+    },
+    "2026-10-29": {
+      "workout_count": 2,
+      "duration_min_total": 55.991536237796154,
+      "activity_counts": {
+        "Traditional Strength Training": 1,
+        "Walking": 1
+      }
+    },
+    "2026-10-30": {
+      "workout_count": 3,
+      "duration_min_total": 76.77937801678975,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1,
+        "Walking": 1
+      }
+    },
+    "2026-10-31": {
+      "workout_count": 3,
+      "duration_min_total": 68.51277953386307,
+      "activity_counts": {
+        "Cycling": 2,
+        "Running": 1
+      }
+    },
+    "2026-11-02": {
+      "workout_count": 2,
+      "duration_min_total": 63.47318711479505,
+      "activity_counts": {
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-11-03": {
+      "workout_count": 1,
+      "duration_min_total": 49.50369999806086,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-11-04": {
+      "workout_count": 2,
+      "duration_min_total": 66.52516996661822,
+      "activity_counts": {
+        "Traditional Strength Training": 1,
+        "Walking": 1
+      }
+    },
+    "2026-11-05": {
+      "workout_count": 2,
+      "duration_min_total": 63.14885358015695,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1
+      }
+    },
+    "2026-11-06": {
+      "workout_count": 2,
+      "duration_min_total": 60.98299463987352,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1
+      }
+    },
+    "2026-11-07": {
+      "workout_count": 2,
+      "duration_min_total": 78.33235823313396,
+      "activity_counts": {
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-11-08": {
+      "workout_count": 1,
+      "duration_min_total": 29.14871666431427,
+      "activity_counts": {
+        "Running": 1
+      }
+    },
+    "2026-11-10": {
+      "workout_count": 1,
+      "duration_min_total": 27.02925442854563,
+      "activity_counts": {
+        "Walking": 1
+      }
+    },
+    "2026-11-11": {
+      "workout_count": 3,
+      "duration_min_total": 106.26848734021188,
+      "activity_counts": {
+        "Cycling": 1,
+        "Running": 1,
+        "Traditional Strength Training": 1
+      }
+    },
+    "2026-11-12": {
+      "workout_count": 4,
+      "duration_min_total": 101.63723397056262,
+      "activity_counts": {
+        "Cycling": 2,
+        "Running": 1,
+        "Walking": 1
+      }
+    },
+    "2026-11-13": {
+      "workout_count": 1,
+      "duration_min_total": 36.55723812580109,
+      "activity_counts": {
         "Walking": 1
       }
     }
